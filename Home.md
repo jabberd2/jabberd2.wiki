@@ -1,0 +1,1 @@
+Welcome to the jabberd2 wiki!
