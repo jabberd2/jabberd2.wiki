@@ -4,7 +4,7 @@ This module is still in development, see #217. [http://www.xmpp.org/extensions/x
 If a user's client uses an invalid "ver" hash or always returns nonsense to requests to explain it, they're probably going to repeatedly get requests because nothing else can be done...
 
 = Storage =
-It should be optional to cache either of these in storage, [wiki:Modules-mod_pep mod_pep] will require features info but nothing else would currently use caps-identities and it could be ignored for now. Creation time and last use time might be useful, particularly for deleting olddata.
+It should be optional to cache either of these in storage, [[mod_pep|Modules-mod_pep]] will require features info but nothing else would currently use caps-identities and it could be ignored for now. Creation time and last use time might be useful, particularly for deleting olddata.
 
 There needs to be some way to indicate that a given "ver" hash has no features or identities... perhaps a NULL data entry? Some DBs won't allow a primary key field to have NULL values.
 

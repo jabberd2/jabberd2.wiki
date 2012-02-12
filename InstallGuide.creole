@@ -9,7 +9,7 @@ This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|I
  * [[Quick StartGuide|InstallGuide-QuickStartGuide]]
  * [[Troubleshooting Tips for Jabberd2|InstallGuide-Troubleshooting]]
 
- 1. [wiki:InstallGuide-IntroductionIntroduction]
+ 1. [[Introduction|InstallGuide-Introduction]]
  2. [[Preparation for Jabberd2|InstallGuide-PreparationForJabberd2]]
  3. [[Install Jabberd2|InstallGuide-InstallJabberd2]]
  4. [[BasicConfiguration|InstallGuide-BasicConfiguration]]
