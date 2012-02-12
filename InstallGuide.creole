@@ -2,6 +2,10 @@
 
 This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|InstallGuide-FAQ]] or the [[Quick Start Guide|InstallGuide-QuickStartGuide]] forquickanswers.
 
+Note: This is a copy of the guide by Will Kamishlian and Robert Norris that was available at http://www.jabberdoc.org/ 
+It is copied here for better availability and easier maintanance.
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/1.0/
 
 == Functional Table of Contents ==
 
