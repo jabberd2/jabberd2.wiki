@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en"
+ lang="en" dir="ltr">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>
+    jabberd2:installguide_sourcebasedinstall    [Xiaoka Wiki]
+  </title>
+
+  <meta name="generator" content="DokuWiki"/>
+<meta name="robots" content="noindex,follow"/>
+<meta name="date" content="1970-01-01T00:00:00+0000"/>
+<meta name="keywords" content="jabberd2,installguide_sourcebasedinstall"/>
+<link rel="search" type="application/opensearchdescription+xml" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/lib/exe/opensearch.php" title="Xiaoka Wiki"/>
+<link rel="start" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/"/>
+<link rel="contents" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall?do=index" title="Sitemap"/>
+<link rel="alternate" type="application/rss+xml" title="Recent Changes" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/feed.php"/>
+<link rel="alternate" type="application/rss+xml" title="Current Namespace" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/feed.php?mode=list&ns=jabberd2"/>
+<link rel="alternate" type="text/html" title="Plain HTML" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/_export/xhtml/jabberd2:installguide_sourcebasedinstall"/>
+<link rel="stylesheet" media="screen" type="text/css" href="http://web.archive.org/web/20120212150644cs_/http://codex.xiaoka.com/wiki/lib/exe/css.php?t=xiaoka&tseed=1311750039"/>
+<link rel="stylesheet" media="all" type="text/css" href="http://web.archive.org/web/20120212150644cs_/http://codex.xiaoka.com/wiki/lib/exe/css.php?s=all&t=xiaoka&tseed=1311750039"/>
+<link rel="stylesheet" media="print" type="text/css" href="http://web.archive.org/web/20120212150644cs_/http://codex.xiaoka.com/wiki/lib/exe/css.php?s=print&t=xiaoka&tseed=1311750039"/>
+<script type="text/javascript"><!--//--><![CDATA[//><!--
+var NS='jabberd2';var JSINFO = {"id":"jabberd2:installguide_sourcebasedinstall","namespace":"jabberd2"};
+//--><!]]></script>
+<script type="text/javascript" charset="utf-8" src="http://web.archive.org/web/20120212150644js_/http://codex.xiaoka.com/wiki/lib/exe/js.php?tseed=1311750039"></script>
+<script type="text/javascript"><!--//--><![CDATA[//><!--
+
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://web.archive.org/web/20120212150644/http://www/");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+		  
+//--><!]]></script>
+<script type="text/javascript"><!--//--><![CDATA[//><!--
+
+var pageTracker = _gat._getTracker("UA-384196-9");
+pageTracker._initData();
+pageTracker._trackPageview();
+		  
+//--><!]]></script>
+
+  <link rel="shortcut icon" href="http://web.archive.org/web/20120212150644im_/http://codex.xiaoka.com/wiki/lib/tpl/xiaoka/images/favicon.ico" />
+
+  </head>
+
+<body>
+<!-- Start of LiveWebDisclaimer.jsp output -->
+
+<style type="text/css">body{margin-top:0!important;padding-top:0!important;min-width:800px!important;}#wm-ipp a:hover{text-decoration:underline!important;}</style>
+<div id="wm-ipp" style="display:none; position:relative;padding:0 5px;min-height:70px;min-width:800px; z-index:9000;">
+<div id="wm-ipp-inside" style="position:fixed;padding:0!important;margin:0!important;width:97%;min-width:780px;border:5px solid #000;border-top:none;background-image:url(http://staticweb.archive.org/images/toolbar/wm_tb_bk_trns.png);text-align:center;-moz-box-shadow:1px 1px 3px #333;-webkit-box-shadow:1px 1px 3px #333;box-shadow:1px 1px 3px #333;font-size:11px!important;font-family:'Lucida Grande','Arial',sans-serif!important;">
+   <table style="border-collapse:collapse;margin:0;padding:0;width:100%;"><tbody><tr>
+   <td style="padding:10px;vertical-align:top;min-width:110px;">
+   <a href="http://wayback.archive.org/web/" title="Wayback Machine home page" style="background-color:transparent;border:none;"><img src="http://staticweb.archive.org/images/toolbar/wayback-toolbar-logo.png" alt="Wayback Machine" width="110" height="39" border="0"/></a>
+   </td>
+   <td style="padding:0!important;text-align:center;vertical-align:top;width:100%;">
+
+       <table style="border-collapse:collapse;margin:0 auto;padding:0;width:570px;"><tbody><tr>
+       <td style="padding:3px 0;" colspan="2">
+           <form target="_top" method="get" action="http://wayback.archive.org/web/form-submit.jsp" name="wmtb" id="wmtb" style="margin:0!important;padding:0!important;"><input type="text" name="url" id="wmtbURL" value="http://codex.xiaoka.com/wiki/jabberd2:InstallGuide/SourceBasedInstall?format=txt" style="width:400px;font-size:11px;font-family:'Lucida Grande','Arial',sans-serif;" onfocus="javascript:this.focus();this.form.select();" /><input type="hidden" name="type" value="replay"><input type="hidden" name="date" value="20120212150644"><input type="submit" value="Go" style="font-size:11px;font-family:'Lucida Grande','Arial',sans-serif;margin-left:5px;"/><span id="wm_tb_options" style="display:block;"></span></form>
+       </td>
+       </tr>
+       <tr>
+       <td style="padding:0!important;">
+           <table style="border-collapse:collapse;margin:0;padding:0;width:100%;"><tbody><tr>
+               <td rowspan="2" style="padding-right:10px!important;"><img src="http://staticweb.archive.org/images/toolbar/icon_alert.png" width="24" height="24" border="0" alt="Alert!"/></td>
+               <td style="font-family:'Arial',sans-serif;font-size:14px;font-weight:700;color:#2eaeec; text-align:left;">The Wayback Machine hasn't archived a capture for that URL.</td>
+           </tr>
+           <tr>
+               <td style="font-family:'Georgia',serif;font-size:13px;color:#333; text-align:left;">Here's a capture taken 0 minutes ago from the live web that will become part of the permanent archive in the next few months.</td>
+           </tr></tbody></table>
+       </td>
+       </tr></tbody></table>
+   </td>
+   <td style="text-align:right;padding:5px;width:65px;font-size:11px!important;">
+       <a href="javascript:;" onclick="document.getElementById('wm-ipp').style.display='none';" style="display:block;padding-right:18px;background:url(http://staticweb.archive.org/images/toolbar/wm_tb_close.png) no-repeat 100% 0;color:#33f;font-family:'Lucida Grande','Arial',sans-serif;margin-bottom:23px;background-color:transparent;border:none;" title="Close the toolbar">Close</a>
+       <a href="http://faq.web.archive.org/" style="display:block;padding-right:18px;background:url(http://staticweb.archive.org/images/toolbar/wm_tb_help.png) no-repeat 100% 0;color:#33f;font-family:'Lucida Grande','Arial',sans-serif;background-color:transparent;border:none;" title="Get some help using the Wayback Machine">Help</a>
+   </td>
+   </tr></tbody></table>
+
+</div>
+</div>
+<script type="text/javascript" src="http://staticweb.archive.org/js/disclaim-element.js" ></script>
+<script type="text/javascript">
+  var wmDisclaimBanner = document.getElementById("wm-ipp");
+  if(wmDisclaimBanner != null) {
+    disclaimElement(wmDisclaimBanner);
+  }
+</script>
+<!-- End of LiveWebDisclaimer.jsp output -->
+
+<div class="dokuwiki">
+  
+  <div class="stylehead">
+
+    <div class="header">
+      <div class="pagename">
+        &there4; <a href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall?do=backlink"  title="Backlinks">jabberd2:installguide_sourcebasedinstall</a>      </div>
+      <div class="logo">
+        <a href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/"  name="dokuwiki__top" id="dokuwiki__top" accesskey="h" title="[H]"><img src="http://web.archive.org/web/20120212150644im_/http://www.xiaoka.com/logo.png" alt="XIAOKA" /></a>      </div>
+
+      <div class="clearer"></div>
+    </div>
+
+    
+    <div class="bar" id="bar__top">
+      <div class="bar-left" id="bar__topleft">
+                <form class="button btn_revs" method="get" action="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall"><div class="no"><input type="hidden" name="do" value="revisions" /><input type="submit" value="Old revisions" class="button" accesskey="o" title="Old revisions [O]" /></div></form>      </div>
+
+      <div class="bar-right" id="bar__topright">
+        <form class="button btn_recent" method="get" action="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall"><div class="no"><input type="hidden" name="do" value="recent" /><input type="submit" value="Recent changes" class="button" accesskey="r" title="Recent changes [R]" /></div></form>        <a  href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/feed.php" title="Recent changes RSS feed"><img src="http://web.archive.org/web/20120212150644im_/http://codex.xiaoka.com/wiki/lib/tpl/xiaoka/images/rss_orange.png" width="23" height="23" alt="Recent changes RSS feed" /></a>
+        <form action="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/" accept-charset="utf-8" class="search" id="dw__search" method="get"><div class="no"><input type="hidden" name="do" value="search" /><input type="text" id="qsearch__in" accesskey="f" name="id" class="edit" title="[F]" /><input type="submit" value="Search" class="button" title="Search" /><div id="qsearch__out" class="ajax_qsearch JSpopup"></div></div></form>&nbsp;
+      </div>
+
+      <div class="clearer"></div>
+    </div>
+
+        <div class="breadcrumbs">
+      <span class="bchead">Trace:</span>          </div>
+    
+    
+  </div>
+  
+  
+  <div class="page">
+    <!-- wikipage start -->
+    
+<h1 class="sectionedit1"><a name="this_topic_does_not_exist_yet" id="this_topic_does_not_exist_yet">This topic does not exist yet</a></h1>
+<div class="level1">
+
+<p>
+You&#039;ve followed a link to a topic that doesn&#039;t exist yet. If permissions allow, you may create it by using the <code>Create this page</code> button.
+</p>
+
+</div>
+
+    <!-- wikipage stop -->
+  </div>
+
+  <div class="clearer">&nbsp;</div>
+
+  
+  <div class="stylefoot">
+
+    <div class="meta">
+      <div class="user">
+              </div>
+      <div class="doc">
+              </div>
+    </div>
+
+   
+    <div class="bar" id="bar__bottom">
+      <div class="bar-left" id="bar__bottomleft">
+                <form class="button btn_revs" method="get" action="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall"><div class="no"><input type="hidden" name="do" value="revisions" /><input type="submit" value="Old revisions" class="button" accesskey="o" title="Old revisions [O]" /></div></form>              </div>
+      <div class="bar-right" id="bar__bottomright">
+                                        <form class="button btn_login" method="get" action="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall"><div class="no"><input type="hidden" name="do" value="login" /><input type="hidden" name="sectok" value="062f13c998193939c2ef04bc36142102" /><input type="submit" value="Login" class="button" title="Login" /></div></form>        <form class="button btn_index" method="get" action="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:installguide_sourcebasedinstall"><div class="no"><input type="hidden" name="do" value="index" /><input type="submit" value="Sitemap" class="button" accesskey="x" title="Sitemap [X]" /></div></form>        <a class="nolink" href="http://web.archive.org/web/20120212150644/http://codex.xiaoka.com/wiki/jabberd2:InstallGuide/SourceBasedInstall?format=txt#dokuwiki__top"><input type="button" class="button" value="Back to top" onclick="window.scrollTo(0, 0)" title="Back to top" /></a>&nbsp;
+      </div>
+      <div class="clearer"></div>
+    </div>
+
+  </div>
+
+  
+</div>
+
+<div class="footerinc">
+
+
+
+</div>
+
+<div class="no"></div>
+</body>
+</html>
+
+
+
+
+
+<!--
+     FILE ARCHIVED ON 15:06:44 2 12, 2012 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 15:06:44 2 12, 2012.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
