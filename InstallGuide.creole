@@ -1,42 +1,42 @@
 = Jabberd 2 Installation and Administration Guide =
 
-This is the Jabberd 2 Installation and Administration Guide. Jump to the [wiki:InstallGuide/FAQ FAQ] or the [wiki:InstallGuide/QuickStartGuide Quick Start Guide] for quick answers.
+This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|InstallGuide-FAQ]] or the [[Quick Start Guide|InstallGuide-QuickStartGuide]] forquickanswers.
 
 
 == Functional Table of Contents ==
 
- * [wiki:InstallGuide/FAQ Frequently Asked Questions]
- * [wiki:InstallGuide/QuickStartGuide Quick Start Guide]
- * [wiki:InstallGuide/Troubleshooting Troubleshooting Tips for Jabberd 2]
+ * [[Frequently AskedQuestions|InstallGuide-FAQ]]
+ * [[Quick StartGuide|InstallGuide-QuickStartGuide]]
+ * [[Troubleshooting Tips for Jabberd2|InstallGuide-Troubleshooting]]
 
- 1. [wiki:InstallGuide/Introduction Introduction]
- 2. [wiki:InstallGuide/PreparationForJabberd2 Preparation for Jabberd 2]
- 3. [wiki:InstallGuide/InstallJabberd2 Install Jabberd 2]
- 4. [wiki:InstallGuide/BasicConfiguration Basic Configuration]
- 5. [wiki:InstallGuide/CommonConfigurationTasks Common Configuration Tasks]
- 6. [wiki:InstallGuide/CommonAdministrativeTasks Common Administrative Tasks]
- 7. [wiki:InstallGuide/RouterConfiguration router.xml Configuration]
- 8. [wiki:InstallGuide/Router-usersConfiguration router-users.xml Configuration]
- 9. [wiki:InstallGuide/SmConfiguration sm.xml Configuration]
- 10. [wiki:InstallGuide/ResolverConfiguration resolver.xml Configuration]
- 11. [wiki:InstallGuide/s2sConfiguration s2s.xml Configuration]
- 12. [wiki:InstallGuide/c2sConfiguration c2s.xml Configuration]
- 13. [wiki:InstallGuide/Jabberd2Architecture Jabberd 2 Architecture (Draft)]
+ 1. [wiki:InstallGuide-IntroductionIntroduction]
+ 2. [[Preparation for Jabberd2|InstallGuide-PreparationForJabberd2]]
+ 3. [[Install Jabberd2|InstallGuide-InstallJabberd2]]
+ 4. [[BasicConfiguration|InstallGuide-BasicConfiguration]]
+ 5. [[Common ConfigurationTasks|InstallGuide-CommonConfigurationTasks]]
+ 6. [[Common AdministrativeTasks|InstallGuide-CommonAdministrativeTasks]]
+ 7. [[router.xmlConfiguration|InstallGuide-RouterConfiguration]]
+ 8. [[router-users.xmlConfiguration|InstallGuide-Router-usersConfiguration]]
+ 9. [[sm.xmlConfiguration|InstallGuide-SmConfiguration]]
+ 10. [[resolver.xmlConfiguration|InstallGuide-ResolverConfiguration]]
+ 11. [[s2s.xmlConfiguration|InstallGuide-s2sConfiguration]]
+ 12. [[c2s.xmlConfiguration|InstallGuide-c2sConfiguration]]
+ 13. [[Jabberd 2 Architecture(Draft)|InstallGuide-Jabberd2Architecture]]
 
 === Appendices ===
- 1. [wiki:InstallGuide/QuickStartGuide Quick Start Guide]
- 2. [wiki:InstallGuide/OpenSSLInstall Installing OpenSSL for Jabberd 2]
- 3. [wiki:InstallGuide/BerkeleyDBInstall Installing Berkeley DB for Jabberd 2]
- 4. [wiki:InstallGuide/MySQLInstall Installing MySQL for Jabberd 2]
- 5. [wiki:InstallGuide/libidnInstall Installing Libidn for Jabberd 2]
- 6. [wiki:InstallGuide/OpenSSLConfiguration Generating a Self-Signed SSL Certificate]
- 7. [wiki:InstallGuide/CorporateConfiguration Jabberd for Corporate Us]
- 8. [wiki:InstallGuide/StartupShutdown Automatic Startup and Shutdown Using an RC Script]
- 9. [wiki:InstallGuide/Daemontools Automatic Startup and Shutdown Using Daemontools]
- 10. [wiki:InstallGuide/SystemMonitoring Using Jabber for Linux System Monitoring]
- 11. [wiki:InstallGuide/Transports Primer on Transports and Jabberd 2]
- 12. [wiki:InstallGuide/Troubleshooting Troubleshooting Tips for Jabberd 2]
- 13. [wiki:InstallGuide/MU-Conferencing Multi User Conferencing (MU-Conference) for Jabberd2]
+ 1. [[Quick StartGuide|InstallGuide-QuickStartGuide]]
+ 2. [[Installing OpenSSL for Jabberd2|InstallGuide-OpenSSLInstall]]
+ 3. [[Installing Berkeley DB for Jabberd2|InstallGuide-BerkeleyDBInstall]]
+ 4. [[Installing MySQL for Jabberd2|InstallGuide-MySQLInstall]]
+ 5. [[Installing Libidn for Jabberd2|InstallGuide-libidnInstall]]
+ 6. [[Generating a Self-Signed SSLCertificate|InstallGuide-OpenSSLConfiguration]]
+ 7. [[Jabberd for CorporateUs|InstallGuide-CorporateConfiguration]]
+ 8. [[Automatic Startup and Shutdown Using an RCScript|InstallGuide-StartupShutdown]]
+ 9. [[Automatic Startup and Shutdown UsingDaemontools|InstallGuide-Daemontools]]
+ 10. [[Using Jabber for Linux SystemMonitoring|InstallGuide-SystemMonitoring]]
+ 11. [[Primer on Transports and Jabberd2|InstallGuide-Transports]]
+ 12. [[Troubleshooting Tips for Jabberd2|InstallGuide-Troubleshooting]]
+ 13. [[Multi User Conferencing (MU-Conference) forJabberd2|InstallGuide-MU-Conferencing]]
 
 
 == Alphabetical Table of Contents ==

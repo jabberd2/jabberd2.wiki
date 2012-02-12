@@ -102,7 +102,7 @@ Jabberd 2 relies on OpenSSL versions 0.9.6b or higher.
 
 If you upgrade OpenSSL, you may need to recompile installed software that currently relies on an older version of OpenSSL. This warning is provided because many utilities rely on OpenSSL, and these may cease to function after OpenSSL is upgraded. Caution is recommended when upgrading OpenSSL, and detailed instructions for upgrading OpenSSL are beyond the scope of this manual. 
 
-See the [http://www.openssl.org/ OpenSSL site] for more information. OpenSSL downloads can be found on the [http://www.openssl.org/source OpenSSL Source page]. Instructions for installing OpenSSL for Jabberd 2 are included in the appendix to this guide.  See [wiki:InstallGuide/OpenSSLConfiguration Installing OpenSSL for Jabberd 2].
+See the [http://www.openssl.org/ OpenSSL site] for more information. OpenSSL downloads can be found on the [http://www.openssl.org/source OpenSSL Source page]. Instructions for installing OpenSSL for Jabberd 2 are included in the appendix to this guide.  See [[Installing OpenSSL for Jabberd2|InstallGuide-OpenSSLConfiguration]].
 
 === 2.4.2 Libidn ===
 
@@ -112,7 +112,7 @@ Libidn provides necessary string manipulation functionality for Jabberd 2. Prior
 
 Jabberd 2 relies on libidn version 0.3.0 or higher. 
 
-See the [http://www.gnu.org/software/libidn/ Libidn] site for more information. Libidn downloads can be found on the [http://www.gnu.org/software/libidn/#downloading Libidn Source page]. Instructions for installing libidn are included in the appendix to this guide. See [wiki:InstallGuide/libidnInstall Installing Libidn for Jabberd 2].
+See the [http://www.gnu.org/software/libidn/ Libidn] site for more information. Libidn downloads can be found on the [http://www.gnu.org/software/libidn/#downloading Libidn Source page]. Instructions for installing libidn are included in the appendix to this guide. See [[Installing Libidn for Jabberd2|InstallGuide-libidnInstall]].
 
 === 2.4.3. Data Storage Package ===
 
@@ -135,7 +135,7 @@ If you have one of these databases installed, you may configure it to work with 
 
 Note that Jabberd requires more than a minimal MySQL installation. In addition to the basic MySQL installation, Jabberd requires that the development libraries and headers be installed. Either perform a ''Max'' installation as listed on [http://www.mysql.com/downloads/mysql-4.0.html the MySQL Downloads page], or install ''Server, Client Programs, Libraries and header files,'' and ''Dynamic client libraries'' separately. It may be necessary to uninstall your current MySQL installation in order to install the additional libraries. 
 
-Appendices to this document contain instructions for installing either MySQL or Berkeley DB for Jabberd 2. See [wiki:InstallGuide/BerkeleyDBInstall Installing Berkeley DB for Jabberd 2] or [wiki:InstallGuide/MySQLInstall Installing MySQL for Jabberd 2].
+Appendices to this document contain instructions for installing either MySQL or Berkeley DB for Jabberd 2. See [[Installing Berkeley DB for Jabberd 2|InstallGuide-BerkeleyDBInstall]] or [[Installing MySQL forJabberd2|InstallGuide-MySQLInstall]].
 
 === 2.4.4. Authentication Package ===
 
@@ -152,4 +152,4 @@ Note that the three supported application data packages can also be used to mana
 
 If you have one of the above authentication data packages installed, you may configure it for use with Jabberd 2. If not, you should install one or more of the above packages.
 
-Appendices to this document contain instructions for installing either MySQL or Berkeley DB for Jabberd 2. See [wiki:InstallGuide/BerkeleyDBInstall Installing Berkeley DB for Jabberd 2] or [wiki:InstallGuide/MySQLInstall Installing MySQL for Jabberd 2].
+Appendices to this document contain instructions for installing either MySQL or Berkeley DB for Jabberd 2. See [[Installing Berkeley DB for Jabberd 2|InstallGuide-BerkeleyDBInstall]] or [[Installing MySQL forJabberd2|InstallGuide-MySQLInstall]].

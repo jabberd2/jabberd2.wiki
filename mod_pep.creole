@@ -15,7 +15,7 @@ This module is still in development, see #127. [http://www.xmpp.org/extensions/x
 This list is likely to be incomplete.
 
 == auto-subscribe/filtered-notifications ==
-Use current presence data and [wiki:Modules/mod_caps mod_caps] to determine what to send resources that we know are online when a new item is published
+Use current presence data and [wiki:Modules-mod_caps mod_caps] to determine what to send resources that we know are online when a new item ispublished
 
 == auto-create/create-nodes ==
 Create blank node entry in '''pep-items'''

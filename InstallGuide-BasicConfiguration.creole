@@ -166,7 +166,7 @@ P Parameter: Data Directory
           </db>   
 }}}
 
-Your Jabberd 2 configuration for storage and authentication is now complete. Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [wiki:InstallGuide/CommonConfigurationTasks Section 5]. 
+Your Jabberd 2 configuration for storage and authentication is now complete. Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [[Section 5|InstallGuide-CommonConfigurationTasks]].
 
 == 4.4. Provision and Configure for MySQL ==
 
@@ -279,7 +279,7 @@ P Parameter: MySQL User and Password
 }}}
 Note that you should change the host setting only if your MySQL server is running on a different host. You should change the port setting only if your MySQL server is running on a non-standard port (port 3306 is the default for MySQL installations).
 
-Your Jabberd 2 configuration for storage and authentication is now complete. Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [wiki:InstallGuide/CommonConfigurationTasks Section 5].
+Your Jabberd 2 configuration for storage and authentication is now complete. Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [[Section5|InstallGuide-CommonConfigurationTasks]].
 
 
 == 4.5. Provision and Configure for PostgreSQL ==
@@ -402,7 +402,7 @@ P Parameter: PostgreSQL User and Password
 }}}
 Note that you should change the host setting only if your PostgreSQL server is running on a different host. You should change the port setting only if your PostgreSQL server is running on a non-standard port (port 5432 is the default for PostgreSQL installations).
 
-Your Jabberd 2 configuration for storage and authentication is now complete. Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [wiki:InstallGuide/CommonConfigurationTasks Section 5]. 
+Your Jabberd 2 configuration for storage and authentication is now complete. Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [[Section 5|InstallGuide-CommonConfigurationTasks]].
 
 == 4.6. Provision and Configure for PAM == #PAMconfig
 
@@ -465,7 +465,7 @@ In sm.xml under the section labeled User options (near the bottom of the file), 
              them to have to register. -->
         <auto-create/>
 }}}
-Your Jabberd 2 configuration for storage and authentication is now complete (provided that you have provisioned and configured for a storage package). Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [wiki:InstallGuide/CommonConfigurationTasks Section 5].
+Your Jabberd 2 configuration for storage and authentication is now complete (provided that you have provisioned and configured for a storage package). Jump to [#test-jabberd2 Test Server] to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [[Section5|InstallGuide-CommonConfigurationTasks]].
 
 {{{ 
 TODO: note that PAM should use SSL/TLS
@@ -624,7 +624,7 @@ In sm.xml under the section labeled User options (near the bottom of the file), 
              them to have to register. -->
         <auto-create/>
 }}}
-Your Jabberd 2 configuration for storage and authentication is now complete (provided that you have provisioned and configured for a storage package). Jump to the next section, [#test-jabberd2 Test Server], to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [wiki:InstallGuide/CommonConfigurationTasks Section 5]. 
+Your Jabberd 2 configuration for storage and authentication is now complete (provided that you have provisioned and configured for a storage package). Jump to the next section, [#test-jabberd2 Test Server], to begin testing your server before moving on other configuration tasks, such as configuring SSL, in [[Section 5|InstallGuide-CommonConfigurationTasks]].
 
 
 == 4.8. Test Server == #test-jabberd2
@@ -656,7 +656,7 @@ C Checkpoint: Connect from a Machine on the Same Network
 C Checkpoint: Connect from Client on Remote Network
     If you are able to connect to your server on the same network, use a Jabber client to connect to it from a remote network. This will test that id is set properly and that the machine name is resolvable via DNS. 
 
-Your Jabberd 2 server is now ready to use. Continue to [wiki:InstallGuide/CommonConfigurationTasks Common Configuration Tasks] which details configuration options, such as enabling SSL connections. 
+Your Jabberd 2 server is now ready to use. Continue to [[Common Configuration Tasks|InstallGuide-CommonConfigurationTasks]] which details configuration options, such as enabling SSL connections.
 
 ----
 © 2003 Will Kamishlian and Robert Norris

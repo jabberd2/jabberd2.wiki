@@ -64,7 +64,7 @@ Jabberd ignores incorrect configuration parameters. Thus, an incorrectly entered
 
 '''I''' Important: Redhat 9 Configuration
 
-Building Jabberd 2 on Redhat 9 requires special configuration because Redhat 9 ships with its own version of Kerberos. For more details, see the [wiki:InstallGuide/FAQ#redhat-specific FAQ about Redhat 9]. 
+Building Jabberd 2 on Redhat 9 requires special configuration because Redhat 9 ships with its own version of Kerberos. For more details, see the [[FAQ about Redhat 9|InstallGuide-FAQ#redhat-specific]].
 
 If you wish to use the default configuration, simply run the configuration command:
 

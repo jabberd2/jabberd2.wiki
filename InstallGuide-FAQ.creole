@@ -2,7 +2,7 @@ Go up: [[ParentWiki]]
 
 = Frequently Asked Questions =
 == Jabberd 2 FAQ ==
-== [wiki:InstallGuide/FAQ#general General] ==
+== [[General|InstallGuide-FAQ#general]]==
     * I've read the guide and the FAQ; however, I still have a question. Where can I search for answers?
     * Where is the Jabberd 2 homepage?
     * There's a feature that I'd like to see included with Jabberd 2. Where should I post my suggestion?
