@@ -1,0 +1,43 @@
+= Jabberd 2 Installation and Administration Guide =
+
+This is the Jabberd 2 Installation and Administration Guide. Jump to the [wiki:InstallGuide/FAQ FAQ] or the [wiki:InstallGuide/QuickStartGuide Quick Start Guide] for quick answers.
+
+
+== Functional Table of Contents ==
+
+ * [wiki:InstallGuide/FAQ Frequently Asked Questions]
+ * [wiki:InstallGuide/QuickStartGuide Quick Start Guide]
+ * [wiki:InstallGuide/Troubleshooting Troubleshooting Tips for Jabberd 2]
+
+ 1. [wiki:InstallGuide/Introduction Introduction]
+ 2. [wiki:InstallGuide/PreparationForJabberd2 Preparation for Jabberd 2]
+ 3. [wiki:InstallGuide/InstallJabberd2 Install Jabberd 2]
+ 4. [wiki:InstallGuide/BasicConfiguration Basic Configuration]
+ 5. [wiki:InstallGuide/CommonConfigurationTasks Common Configuration Tasks]
+ 6. [wiki:InstallGuide/CommonAdministrativeTasks Common Administrative Tasks]
+ 7. [wiki:InstallGuide/RouterConfiguration router.xml Configuration]
+ 8. [wiki:InstallGuide/Router-usersConfiguration router-users.xml Configuration]
+ 9. [wiki:InstallGuide/SmConfiguration sm.xml Configuration]
+ 10. [wiki:InstallGuide/ResolverConfiguration resolver.xml Configuration]
+ 11. [wiki:InstallGuide/s2sConfiguration s2s.xml Configuration]
+ 12. [wiki:InstallGuide/c2sConfiguration c2s.xml Configuration]
+ 13. [wiki:InstallGuide/Jabberd2Architecture Jabberd 2 Architecture (Draft)]
+
+=== Appendices ===
+ 1. [wiki:InstallGuide/QuickStartGuide Quick Start Guide]
+ 2. [wiki:InstallGuide/OpenSSLInstall Installing OpenSSL for Jabberd 2]
+ 3. [wiki:InstallGuide/BerkeleyDBInstall Installing Berkeley DB for Jabberd 2]
+ 4. [wiki:InstallGuide/MySQLInstall Installing MySQL for Jabberd 2]
+ 5. [wiki:InstallGuide/libidnInstall Installing Libidn for Jabberd 2]
+ 6. [wiki:InstallGuide/OpenSSLConfiguration Generating a Self-Signed SSL Certificate]
+ 7. [wiki:InstallGuide/CorporateConfiguration Jabberd for Corporate Us]
+ 8. [wiki:InstallGuide/StartupShutdown Automatic Startup and Shutdown Using an RC Script]
+ 9. [wiki:InstallGuide/Daemontools Automatic Startup and Shutdown Using Daemontools]
+ 10. [wiki:InstallGuide/SystemMonitoring Using Jabber for Linux System Monitoring]
+ 11. [wiki:InstallGuide/Transports Primer on Transports and Jabberd 2]
+ 12. [wiki:InstallGuide/Troubleshooting Troubleshooting Tips for Jabberd 2]
+ 13. [wiki:InstallGuide/MU-Conferencing Multi User Conferencing (MU-Conference) for Jabberd2]
+
+
+== Alphabetical Table of Contents ==
+[[SubWiki(InstallGuide/,1)]]
