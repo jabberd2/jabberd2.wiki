@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[InstallGuide]]
 
 = 8. Router-users.xml Configuration =
 
@@ -18,6 +18,6 @@ Once the default password in router-users.xml is changed, the corresponding pass
 These passwords are found in the sections labeled Router connection configuration near the top of the above listed files. 
 
 ----
-© 2003 Will Kamishlian and Robert Norris
+© 2003-2012 Will Kamishlian, Robert Norris and Tomasz Sterna
 
 [[Image(http://jabberd.jabberstudio.org/2/docs/ccommons.gif, right)]]This work is licensed under the Creative Commons Attribution-!NonCommercial-!ShareAlike License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/1.0/ or send a letter to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.
