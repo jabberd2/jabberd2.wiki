@@ -1,7 +1,7 @@
 Welcome to the jabberd2 wiki!
 
 * [Quick StartGuide](InstallGuide-QuickStartGuide)
-* [Installation Guide](InstallGuide)
+* [Installation Guide](wiki/InstallGuide)
 * [Jabberd 2 Architecture](InstallGuide-Jabberd2Architecture)
 
 # Addons 
