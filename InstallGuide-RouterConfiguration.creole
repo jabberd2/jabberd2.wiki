@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[InstallGuide]]
 
 = 7. Router.xml Configuration =
 
@@ -68,6 +68,6 @@ The aci section specifies the type of access for each user specified in router-u
 Although Jabberd does not have a facility for logging all packets, such a facility could be easily provided by specifying a user with 'acl = 'log' permissions and creating a component that would connect to the router as this user. Such a component would then be able to log all Jabberd packets.
 
 ----
-© 2003 Will Kamishlian and Robert Norris
+© 2003-2012 Will Kamishlian, Robert Norris and Tomasz Sterna
 
 [[Image(http://jabberd.jabberstudio.org/2/docs/ccommons.gif, right)]]This work is licensed under the Creative Commons Attribution-!NonCommercial-!ShareAlike License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/1.0/ or send a letter to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.
