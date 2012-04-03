@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[Jabberd2]]
 
 = Quick Start Guide =
 
