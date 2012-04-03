@@ -11,6 +11,9 @@ This guide is intended to get Jabberd 2 installed and running as quickly as poss
 
 # Install 
     yum install jabberd
+    mysqladmin create jabberd2
+    mysql jabberd2 < /usr/share/jabberd/db-setup.mysql
+    (create user in mysql for jabberd2 database) 
 
 note: for Centos you must enable EPEL repo (http://fedoraproject.org/wiki/EPEL)
 
