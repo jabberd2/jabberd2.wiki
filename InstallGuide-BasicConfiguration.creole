@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[InstallGuide]]
 
 = 4. Basic Configuration =
 
@@ -659,6 +659,6 @@ C Checkpoint: Connect from Client on Remote Network
 Your Jabberd 2 server is now ready to use. Continue to [[Common Configuration Tasks|InstallGuide-CommonConfigurationTasks]] which details configuration options, such as enabling SSL connections.
 
 ----
-© 2003 Will Kamishlian and Robert Norris
+© 2012 Will Kamishlian, Robert Norris, Tomasz Sterna
 
 [[Image(http://jabberd.jabberstudio.org/2/docs/ccommons.gif, right)]]This work is licensed under the Creative Commons Attribution-!NonCommercial-!ShareAlike License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/1.0/ or send a letter to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.
