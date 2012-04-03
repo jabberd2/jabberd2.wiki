@@ -1,6 +1,6 @@
 Welcome to the jabberd2 wiki!
 
-* [Quick StartGuide](wiki/InstallGuide-QuickStartGuide)
+* [Quick StartGuide for RPM](wiki/InstallGuide-QuickStartGuideRPM) or [Quick StartGuide](wiki/InstallGuide-QuickStartGuide)
 * [Installation Guide](wiki/InstallGuide)
 * [Jabberd 2 Architecture](wiki/InstallGuide-Jabberd2Architecture)
 
