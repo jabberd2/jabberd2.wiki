@@ -4,14 +4,14 @@ Go up: [[ParentWiki]]
 
 This guide is intended to get Jabberd 2 installed and running as quickly as possible:
 
-   1. Install OpenSSL
-   2. Install Berkeley DB
-   3. Install Libidn
-   4. Create Jabber User and Group
-   5. Create Directories for Data and Logging
-   6. Install Jabberd 2
-   7. Configure Server
-   8. Test Server
+   # Install OpenSSL
+   # Install Berkeley DB
+   # Install Libidn
+   # Create Jabber User and Group
+   # Create Directories for Data and Logging
+   # Install Jabberd 2
+   # Configure Server
+   # Test Server
 
 Jabberd 2 can use MySQL, PostgreSQL or Berkeley DB to store its data. MySQL is the recommended database for Jabberd 2; however, this guide suggests using Berkeley DB because it requires the least amount of configuration for Jabberd 2 data storage. See the Jabberd 2 Installation and Administrative Guide for a detailed guide to installing and configuring Jabberd 2.
 
