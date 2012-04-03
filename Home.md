@@ -1,18 +1,19 @@
 Welcome to the jabberd2 wiki!
 
-* [Quick StartGuide](InstallGuide-QuickStartGuide)
+* [Quick StartGuide](wiki/InstallGuide-QuickStartGuide)
 * [Installation Guide](wiki/InstallGuide)
-* [Jabberd 2 Architecture](InstallGuide-Jabberd2Architecture)
+* [Jabberd 2 Architecture](wiki/InstallGuide-Jabberd2Architecture)
 
 # Addons 
-* [Multi User Conferencing (MU-Conference)] (InstallGuide-MU-Conferencing)
-* [BOSH connection manager (for WEB clients)] (InstallGuide-punjab)
+* [Multi User Conferencing (MU-Conference)] (wiki/InstallGuide-MU-Conferencing)
+* [BOSH connection manager (for WEB clients)] (wiki/InstallGuide-punjab)
 
 # Usage 
-*  [Generating a Self-Signed SSL Certificate] (InstallGuide-OpenSSLConfiguration)
-*  [Jabberd for CorporateUs] (InstallGuide-CorporateConfiguration)
-*  [Using Jabber for Linux System Monitoring] (InstallGuide-SystemMonitoring)
+*  [Generating a Self-Signed SSL Certificate] (wiki/InstallGuide-OpenSSLConfiguration)
+*  [Jabberd for CorporateUs] (wiki/InstallGuide-CorporateConfiguration)
+*  [Using Jabber for Linux System Monitoring] (wiki/InstallGuide-SystemMonitoring)
+*  [Using Jabber for PBX integration] (wiki/UsageGuide-PBXIntegration)
 
 # Troubleshooting 
- * [Troubleshooting Tips for Jabberd2] (InstallGuide-Troubleshooting)
- * [Frequently Asked Questions] (InstallGuide-FAQ)
+ * [Troubleshooting Tips for Jabberd2] (wiki/InstallGuide-Troubleshooting)
+ * [Frequently Asked Questions] (wiki/InstallGuide-FAQ)
