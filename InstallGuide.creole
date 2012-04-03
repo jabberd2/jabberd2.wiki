@@ -20,26 +20,13 @@ This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|I
  * [[s2s.xml Configuration|InstallGuide-s2sConfiguration]]
  * [[c2s.xml Configuration|InstallGuide-c2sConfiguration]]
 
-=== Addons ===
-* [[Multi User Conferencing (MU-Conference) |InstallGuide-MU-Conferencing]]
-* [[BOSH connection manager (for WEB clients) |InstallGuide-punjab]]
-
-=== Troubleshooting ===
- * [[Troubleshooting Tips for Jabberd2|InstallGuide-Troubleshooting]]
- * [[Frequently Asked Questions|InstallGuide-FAQ]]
-
-
 == Appendices ==
-*  [[Jabberd 2 Architecture|InstallGuide-Jabberd2Architecture]]
 *  [[Installing OpenSSL for Jabberd2|InstallGuide-OpenSSLInstall]]
 *  [[Installing Berkeley DB for Jabberd2|InstallGuide-BerkeleyDBInstall]]
 *  [[Installing MySQL for Jabberd2|InstallGuide-MySQLInstall]]
 *  [[Installing Libidn for Jabberd2|InstallGuide-libidnInstall]]
-*  [[Generating a Self-Signed SSLCertificate|InstallGuide-OpenSSLConfiguration]]
-*  [[Jabberd for CorporateUs|InstallGuide-CorporateConfiguration]]
 *  [[Automatic Startup and Shutdown Using an RCScript|InstallGuide-StartupShutdown]]
 *  [[Automatic Startup and Shutdown Using Daemontools|InstallGuide-Daemontools]]
-*  [[Using Jabber for Linux System Monitoring|InstallGuide-SystemMonitoring]]
 *  [[Primer on Transports and Jabberd2|InstallGuide-Transports]]
 
 == Alphabetical Table of Contents ==
