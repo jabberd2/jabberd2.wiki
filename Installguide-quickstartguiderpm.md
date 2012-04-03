@@ -74,7 +74,9 @@ Further down in sm.xml is a section labeled Storage database configuration. This
 
 Start your Jabberd 2 server by using the start up script:
 {{{
+
        service jabberd start
+
 }}}
 
 # Connecting to your Jabberd Server 
