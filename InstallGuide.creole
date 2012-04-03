@@ -1,6 +1,6 @@
 = Jabberd 2 Installation and Administration Guide =
 
-This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|InstallGuide-FAQ]] or the [[Quick Start Guide|InstallGuide-QuickStartGuide]] forquickanswers.
+This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|InstallGuide-FAQ]] or the [[Quick Start Guide|InstallGuide-QuickStartGuide]] for quickanswers.
 
 Note: This is a copy of the guide by Will Kamishlian and Robert Norris that was available at http://www.jabberdoc.org/ 
 It is copied here for better availability and easier maintanance.
