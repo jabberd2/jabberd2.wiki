@@ -90,6 +90,11 @@ Further down in sm.xml is a section labeled Storage database configuration. This
               <pass>secret_pass</pass>
              </mysql>        
 
+# Create jabber user
+
+    mysql jabberd2 -u root -p
+    mysql> insert into authreg (username, realm, password) values ('myusername', 'somedomain.com', 'mypassword'); 
+
 # Starting Jabberd 2 
 
 Start your Jabberd 2 server by using the start up script:
@@ -98,6 +103,6 @@ Start your Jabberd 2 server by using the start up script:
 
 # Connecting to your Jabberd Server 
 
-You should now be able to connect to your Jabberd server, and create a new account. Your account name should be something like someuser@somemachine.somedomain.com. If you are unable to connect, make certain that the hostname used is resolvable from the machine on which the client is running.
+You should now be able to connect to your Jabberd server. Check the FAQ if you have problems
 
 
