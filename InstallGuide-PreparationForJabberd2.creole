@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[InstallGuide]]
 = 2. Preparation for Jabberd 2 =
 
 This section will prepare you and your system to install Jabberd 2:
