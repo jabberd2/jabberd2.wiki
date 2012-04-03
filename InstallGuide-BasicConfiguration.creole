@@ -4,9 +4,9 @@ Go up: [[InstallGuide]]
 
 This section provides a quick road map for the most basic configuration and testing of your Jabberd 2 installation. Basic setup for Jabberd 2 consists of these three steps:
 
-   1. [#set-sm-c2s-hostname Set Host Name (sm.xml and c2s.xml)]
-   2. [#ready-and-config-storage-auth Provision and Configure for Storage and Authentication Package(s)] 
-   3. [#test-jabberd2 Test Server]
+   # Set Host Name (sm.xml and c2s.xml)
+   # Provision and Configure for Storage and Authentication Package(s)
+   # Test Server
 
 Jabberd 2 is configured via its six XML files. For default installations, these configuration files can be found in /usr/local/etc/jabberd/, and they are accessible from /etc/jabberd if you created the symlink for this directory. Note that this section is easier to complete if you gather the required information in Section 2 beforehand.
 
