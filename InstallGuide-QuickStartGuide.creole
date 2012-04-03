@@ -21,15 +21,17 @@ Configuration
 
 Jabberd 2 can use MySQL, PostgreSQL or Berkeley DB to store its data. MySQL is the recommended database for Jabberd 2; however, this guide suggests using Berkeley DB because it requires the least amount of configuration for Jabberd 2 data storage. See the Jabberd 2 Installation and Administrative Guide for a detailed guide to installing and configuring Jabberd 2.
 
-== A.0.1 Install packages
+== A.0.1 Install packages ==
 
 === Fedora/Centos ===
-
+{{{
  yum install jabberd
-
+}}}
 note: for Centos you must enable EPEL repo (http://fedoraproject.org/wiki/EPEL)
 
 === Debian ===
+
+FIXME
 
 == A.1.1. Install OpenSSL ==
 
