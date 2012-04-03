@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[InstallGuide]]
 
 = 5. Common Configuration Tasks =
 
@@ -35,10 +35,6 @@ Jabberd 2 is designed to provide for STARTTLS and SSL connections not only betwe
 '''N''' Note: Self-Signed Certificates Not Trusted
 
 Note that self-signed certificates are not automatically trusted by Jabber clients because there is no chain of authority against which to verify authenticity. Nevertheless, creating a self-signed certificate not only will allow your Jabber users to communicate over a secure channel (possibly with warnings displayed by the client), but also such a certificate will provide for secure communication among the five Jabberd components (router, sm, s2s and c2s). 
-
-'''N''' Note: Adding Certificates to the PSI Jabber Client
-
-I have written a shell script that retrieves and adds a self-signed certificate to the PSI client certificate store. It is available here in the tools folder. 
 
 === 5.2.1. Assigning a Certificate for Use by Jabber Clients ===
 
@@ -567,9 +563,11 @@ The steps may seem complex; however, installation is actually straightforward, a
 
 Users-Agent relies on these three Perl modules:
 
+{{{     
         Net::Jabber v1.30
         XML::Stream v1.18
         DBI
+}}}
 
 For more information about these modules, see the CPAN site. The easiest way to install these, along with any dependencies, is to use Perl's CPAN.pm install tool. To install the Perl modules, enter the cpan shell by running this command (as super-user):
 
@@ -739,6 +737,6 @@ In order to apply the patch, first get Users-Agent running as in Section 5.10. T
 Edit config.xml so that dbname is the name of your Jabberd 2 MySQL database (usually jabberd2). Edit the username and password if necessary. Restart users-agent, and it should now be connecting to Jabberd 2 vCard data.
 
 ----
-© 2003 Will Kamishlian and Robert Norris
+© 2012 Will Kamishlian, Robert Norris and Tomasz Sterna
 
 [[Image(http://jabberd.jabberstudio.org/2/docs/ccommons.gif, right)]]This work is licensed under the Creative Commons Attribution-!NonCommercial-!ShareAlike License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/1.0/ or send a letter to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.
