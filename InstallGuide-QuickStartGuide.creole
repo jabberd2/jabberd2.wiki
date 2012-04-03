@@ -1,4 +1,4 @@
-Go up: [[Jabberd2]]
+Go up: [[InstallGuide]]
 
 = Quick Start Guide =
 
