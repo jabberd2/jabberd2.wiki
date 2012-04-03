@@ -3,6 +3,7 @@
 This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|InstallGuide-FAQ]] or the [[Quick Start Guide|InstallGuide-QuickStartGuide]] for quickanswers.
 
 == Table of Contents ==
+=== General ===
  * [[Quick StartGuide|InstallGuide-QuickStartGuide]]
  * [[Introduction|InstallGuide-Introduction]]
  * [[Preparation for Jabberd2|InstallGuide-PreparationForJabberd2]]
@@ -10,30 +11,36 @@ This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|I
  * [[Basic Configuration|InstallGuide-BasicConfiguration]]
  * [[Common ConfigurationTasks|InstallGuide-CommonConfigurationTasks]]
  * [[Common AdministrativeTasks|InstallGuide-CommonAdministrativeTasks]]
+
+=== Configuration files ===
  * [[router.xml Configuration|InstallGuide-RouterConfiguration]]
  * [[router-users.xml Configuration|InstallGuide-Router-usersConfiguration]]
  * [[sm.xml Configuration|InstallGuide-SmConfiguration]]
  * [[resolver.xml Configuration|InstallGuide-ResolverConfiguration]]
  * [[s2s.xml Configuration|InstallGuide-s2sConfiguration]]
  * [[c2s.xml Configuration|InstallGuide-c2sConfiguration]]
- * [[Jabberd 2 Architecture|InstallGuide-Jabberd2Architecture]]
+
+=== Addons ===
+*  [[Multi User Conferencing (MU-Conference) forJabberd2|InstallGuide-MU-Conferencing]]
+
+
+=== Troubleshooting ===
  * [[Troubleshooting Tips for Jabberd2|InstallGuide-Troubleshooting]]
  * [[Frequently Asked Questions|InstallGuide-FAQ]]
 
+
 === Appendices ===
- * [[Installing OpenSSL for Jabberd2|InstallGuide-OpenSSLInstall]]
+*  [[Jabberd 2 Architecture|InstallGuide-Jabberd2Architecture]]
+*  [[Installing OpenSSL for Jabberd2|InstallGuide-OpenSSLInstall]]
 *  [[Installing Berkeley DB for Jabberd2|InstallGuide-BerkeleyDBInstall]]
 *  [[Installing MySQL for Jabberd2|InstallGuide-MySQLInstall]]
 *  [[Installing Libidn for Jabberd2|InstallGuide-libidnInstall]]
 *  [[Generating a Self-Signed SSLCertificate|InstallGuide-OpenSSLConfiguration]]
 *  [[Jabberd for CorporateUs|InstallGuide-CorporateConfiguration]]
 *  [[Automatic Startup and Shutdown Using an RCScript|InstallGuide-StartupShutdown]]
-*  [[Automatic Startup and Shutdown UsingDaemontools|InstallGuide-Daemontools]]
-*  [[Using Jabber for Linux SystemMonitoring|InstallGuide-SystemMonitoring]]
+*  [[Automatic Startup and Shutdown Using Daemontools|InstallGuide-Daemontools]]
+*  [[Using Jabber for Linux System Monitoring|InstallGuide-SystemMonitoring]]
 *  [[Primer on Transports and Jabberd2|InstallGuide-Transports]]
-*  [[Troubleshooting Tips for Jabberd2|InstallGuide-Troubleshooting]]
-*  [[Multi User Conferencing (MU-Conference) forJabberd2|InstallGuide-MU-Conferencing]]
-
 
 == Alphabetical Table of Contents ==
 [[SubWiki(InstallGuide/,1)]]
