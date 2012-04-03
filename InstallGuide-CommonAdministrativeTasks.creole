@@ -1,4 +1,4 @@
-Go up: [[ParentWiki]]
+Go up: [[InstallGuide]]
 
 = 6. Common Administrative Tasks =
 
@@ -104,6 +104,6 @@ Sending MOTD's (Messages of the Day) and messages to all online users must be do
 Sending a message to somedomain.com/announce will send a Jabber MOTD to all users on the domain. Offline users will receive the message the next time they log on. Sending a message to somedomain.com/announce/online sends a message only to online users. Note that if your Jabber client does not provide explicit support for MOTD's, you can add a contact with the JID's above, and use that contact to send MOTD's.
 
 ----
-© 2003 Will Kamishlian and Robert Norris
+© 2003-2012 Will Kamishlian, Robert Norris and Tomasz Sterna
 
 [[Image(http://jabberd.jabberstudio.org/2/docs/ccommons.gif, right)]]This work is licensed under the Creative Commons Attribution-!NonCommercial-!ShareAlike License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/1.0/ or send a letter to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.
