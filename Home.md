@@ -7,6 +7,7 @@ Welcome to the jabberd2 wiki!
 # Addons 
 * [Multi User Conferencing (MU-Conference)] (wiki/InstallGuide-MU-Conferencing)
 * [BOSH connection manager (for WEB clients)] (wiki/InstallGuide-punjab)
+* [Sending files via proxy (proxy65) ] (wiki/InstallGuide-proxy65)
 
 # Usage 
 *  [Generating a Self-Signed SSL Certificate] (wiki/InstallGuide-OpenSSLConfiguration)
