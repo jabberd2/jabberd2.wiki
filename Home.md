@@ -18,4 +18,9 @@ Welcome to the jabberd2 wiki!
 # Troubleshooting 
  * [Troubleshooting Tips for Jabberd2] (wiki/InstallGuide-Troubleshooting)
  * [Frequently Asked Questions] (wiki/InstallGuide-FAQ)
- * [Report a bug] (https://bugs.launchpad.net/jabberd2)
+ * [Bug Tracker] (https://bugs.launchpad.net/jabberd2)
+ * Mailing list
+
+   To subscribe send e-mail to jabberd2+subscribe@lists.xiaoka.com.
+
+   [Public list archive] (http://www.mail-archive.com/jabberd2@lists.xiaoka.com/) is available.
