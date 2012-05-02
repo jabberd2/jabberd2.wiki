@@ -34,7 +34,7 @@ Go up: [[ParentWiki]]
     * On Mandrake, why does ./configure fail with the error that mysql (or pgsql)cannot be found?
     * On a clean Debian install, why does ./configure fail to find MySQL?
 
-== General == #general
+== General == 
 
 Q. I've read the guide and the FAQ; however, I still have a question. Where can I search for answers?
 A. There are several good sources for answers. The Jabber FAQ's cover general Jabber questions:
@@ -47,15 +47,15 @@ You can also try searching the Jadmin Archive for questions about jabber adminis
 
 Q. Where is the Jabberd 2 homepage?
 
-A. [http://jabberd2.xiaoka.com/ Jabberd 2 Homepage] 
+A. [[ http://www.jabberd2.org | http://www.jabberd2.org ]]
 
 Q. There's a feature that I'd like to see included with Jabberd 2. Where should I post my suggestion?
 
-A. You can create a [http://jabberd2.xiaoka.com/simpleticket Jabberd 2 enhancement ticket]. (Though it might be a good idea to [http://jabberd2.xiaoka.com/report check] to see if someone has already made the same request. 
+A. You can create a [[ Jabberd 2 enhancement ticket | https://bugs.launchpad.net/jabberd2/+filebug  ]] . (Though it might be a good idea to [[ check | https://bugs.launchpad.net/jabberd2  ]] to see if someone has already made the same request. 
 
 Q. I think I've found a bug in Jabberd 2. Where should I post this information?
 
-A. If you are confident that you've found a bug, you can [http://jabberd2.xiaoka.com/simpleticket create ] Jabberd 2 defect ticket, or you can post a question to the Jabberd List. 
+A. If you are confident that you've found a bug, you can [[  file bug | https://bugs.launchpad.net/jabberd2/+filebug  ]] Jabberd 2 defect ticket, or you can post a question to the Jabberd List. 
 
 Q. How does Jabberd 2 handle multiple domains?
 
