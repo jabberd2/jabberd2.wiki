@@ -18,3 +18,4 @@ Welcome to the jabberd2 wiki!
 # Troubleshooting 
  * [Troubleshooting Tips for Jabberd2] (wiki/InstallGuide-Troubleshooting)
  * [Frequently Asked Questions] (wiki/InstallGuide-FAQ)
+ * [Report a bug] (https://bugs.launchpad.net/jabberd2)
