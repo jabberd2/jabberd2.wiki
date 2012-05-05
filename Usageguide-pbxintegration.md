@@ -5,7 +5,7 @@ jabberd create pipe /var/lib/jabberd/run/pbx
 >
 >    STOP jid/resource [description]                       - closes PBX resource session
 >
->    STATUS                                                - dumps list of currently open PBX sessions
+>    STATUS                                                - dumps list of currently open PBX sessions  (not implemented yet)
 
 
 status: CHAT, ONLINE, DND, AWAY, XA
