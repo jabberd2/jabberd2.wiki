@@ -1,10 +1,15 @@
 jabberd create pipe /var/lib/jabberd/run/pbx 
 
-START jid/resource [[priority ]status] [description]  - opens PBX resource session
-STOP jid/resource [description]                       - closes PBX resource session
-STATUS                                                - dumps list of currently open PBX sessions
+
+>    START jid/resource [[priority ]status] [description]  - opens PBX resource session
+>
+>    STOP jid/resource [description]                       - closes PBX resource session
+>
+>    STATUS                                                - dumps list of currently open PBX sessions
+
 
 status: CHAT, ONLINE, DND, AWAY, XA
+
 priority is integer between -128 and +127
 
 examples:
