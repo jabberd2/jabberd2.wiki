@@ -3,7 +3,7 @@ Welcome to the jabberd2 wiki!
 * [Quick StartGuide for RPM](wiki/InstallGuide-QuickStartGuideRPM) or [Quick StartGuide](wiki/InstallGuide-QuickStartGuide)
 * [Installation Guide](wiki/InstallGuide)
 * [Jabberd 2 Architecture](wiki/InstallGuide-Jabberd2Architecture)
-* [SQL table documentation] (wiki/SQLTableDoc)
+* [SQL Tables Documentation] (wiki/SQLTablesDoc)
 
 # Addons 
 * [Multi User Conferencing (MU-Conference)] (wiki/InstallGuide-MU-Conferencing)
