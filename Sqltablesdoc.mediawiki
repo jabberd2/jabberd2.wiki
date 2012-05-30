@@ -1,0 +1,66 @@
+== active ==
+Stores date/time upon which each account first became active.
+ collection-owner - JID like someone@jabber.org
+ object-sequence  -  auto increment number
+ time  - Stores date/time upon which each account first became active 
+
+example
+ mysql> select * from active;
+ +---------------------------+-----------------+------------+
+ | collection-owner          | object-sequence | time       |
+ +---------------------------+-----------------+------------+
+ | someone@example.org       |               1 | 1320703315 |
+ +---------------------------+-----------------+------------+
+
+
+== authreg == 
+Contains authentication information, including username, realm and password. 
+ username - login name
+ realm    - domain
+ password - clear text password
+
+example
+ mysql> select * from authreg;
+ +----------+------------------+----------+
+ | username | realm            | password |
+ +----------+------------------+----------+
+ | someone  | example.org      | secret   |
+ +----------+------------------+----------+
+
+
+
+== disco-items ==
+Stores persistent discovery information so that it is available for offline retrieval. 
+
+== logout == 
+Stores JID and timestamp for most recent user log out. 
+
+== motd-message ==
+Stores message of the day (MOTD) in XML format. 
+
+== motd-times ==
+Records JID's and timestamps for receipt of MOTD. 
+
+== privacy-default ==
+Stores the name of the current list in use for a user so it can be made active on startup. 
+
+== privacy-items ==
+Stores user privacy lists (blacklists/whitelists). 
+
+== private ==
+Provides private XML storage for uses such as user preferences or bookmarks. 
+
+== queue ==
+Stores queued messages in XML format. 
+
+== roster-groups ==
+Stores user roster items only for those roster items that have an assigned group. 
+
+== roster-items ==
+Stores user roster items, including authorization status. 
+
+== vacation-settings ==
+Handles vacation settings, including start, end and message. 
+
+== vcard ==
+Stores vcard information. 
