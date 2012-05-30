@@ -72,13 +72,13 @@ Used by: mod_roster
  ask              - ask authorization
 
 example
- mysql> select * from `roster-items` where `collection-owner`='cervenka@ipex.cz';
-+------------------+-----------------+-----------------------+-----------------------+------+------+------+
-| collection-owner | object-sequence | jid                   | name                  | to   | from | ask  |
-+------------------+-----------------+-----------------------+-----------------------+------+------+------+
-| neo@example.org |            5704 | bunny@matrix.cz        |  Jitka Mala           |    1 |    1 |    0 |
-| neo@example.org |            5712 | orfeus@dot.com         |  Ivan Mladek          |    1 |    1 |    0 |
-| neo@example.org |            5711 | andrea@example.org     |  Andrea Farna         |    1 |    1 |    0 |
+ mysql> select * from `roster-items`;
+ +------------------+-----------------+-----------------------+-----------------------+------+------+------+
+ | collection-owner | object-sequence | jid                   | name                  | to   | from | ask  |
+ +------------------+-----------------+-----------------------+-----------------------+------+------+------+
+ | neo@example.org |            5704 | bunny@matrix.cz        |  Jitka Mala           |    1 |    1 |    0 |
+ | neo@example.org |            5712 | orfeus@dot.com         |  Ivan Mladek          |    1 |    1 |    0 |
+ | neo@example.org |            5711 | andrea@example.org     |  Andrea Farna         |    1 |    1 |    0 |
 
 
 
