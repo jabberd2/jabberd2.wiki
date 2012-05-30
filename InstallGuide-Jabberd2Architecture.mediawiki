@@ -19,7 +19,7 @@ Jabber, in the form of the XMPP protocol, provides a protocol for messaging, and
 Figures 13.1 and 13.2 below demonstrate how these three types of communication can occur.
 
 '''Figure 13.1.1.''' Jabber Deployment Diagram (High Level View)*:
-{{{
+
              PC 2                      SVR 2                     PC 3
       .-----------------.       .-----------------.       .-----------------.
       |                 |       |                 |       |                 |
@@ -57,11 +57,11 @@ Figures 13.1 and 13.2 below demonstrate how these three types of communication c
                                 `-----------------'       `-----------------'
                                        SVR 3                     PC 4
 
-}}}
+
 Figure 13.1. Adapted from XMPP Core Draft
 
 '''Figure 13.1.2.''' Key to Deployment Diagrams:
-{{{
+
                Key for Deployment Diagrams
       +--------------------------------------------+
       |                                            |
@@ -81,7 +81,7 @@ Figure 13.1. Adapted from XMPP Core Draft
       |    `---------------'                       |
       |                                            |
       +--------------------------------------------+  
-}}}
+
 
 === 13.1.1. Jabber Client to Jabber Server ===
 
@@ -123,7 +123,7 @@ Jabberd 2 also relies on third-party components:
 Figure 13.2 shows how these components communicate and how they are generally located on a single physical server.
 
 '''Figure 13.2.''' Jabberd Deployment Diagram (Component Level View):
-{{{
+
                                 PC 1                   SVR 2                  SVR 3
                          .-----------------.    .-----------------.    .-----------------.
                          |                 |    |                 |    |                 |
@@ -135,33 +135,33 @@ Figure 13.2 shows how these components communicate and how they are generally lo
                          `--------+--------'    `--------+--------'    `--------+--------'
                                   |                      |                      |
                                   |                      |                      |
-.---------------------------------+----------------------+----------------------+----------.
-|                                 |                      |                      |          |
-|      ,---------.           ,----+----.            ,----+----.                 |          |
-|    ,'Authentica-`.       ,' Client to `.        ,' Server to `.               |          |
-|   (   tion Data   +-----+    Server     )   +--+    Server     )              |          |
-|    `.  Package  ,'       `.   (C2S)   ,'    |   `.   (S2S)   ,'               |          |
-|      `---------'           `----+----'      |     `---------'                 |          |
-|                                 |           |                                 |          |
-|                                 |           |                                 |          |
-|                                 |           |                                 |          |
-|                            ,----+----.      |     ,---------.                 |          |
-|                          ,'           `+----+   ,'           `.               |          |
-|                         (    Router     +------+   Resolver    )              |          |
-|                          `.            +----+   `.           ,'               |          |
-|                            `----+----'      |     `---------'                 |          |
-|                                 |           |                                 |          |
-|                                 |           |                                 |          |
-|                                 |           |                                 |          |
-|                                 |           |                                 |          |
-|      ,---------.           ,----+----.      |                            ,----+----.     |
-|    ,'Application`.       ,'  Session  `.    |                          ,'  Foreign  `.   |
-|   (     Data      +-----+    Manager    )   +-------------------------+      IM       )  |
-|    `.  Package  ,'       `.   (SM)    ,'                               `.  Gateway  ,'   |
-|      `---------'           `---------'                                   `---------'     |
-`------------------------------------------------------------------------------------------'
+ .---------------------------------+----------------------+----------------------+----------.
+ |                                 |                      |                      |          |
+ |      ,---------.           ,----+----.            ,----+----.                 |          |
+ |    ,'Authentica-`.       ,' Client to `.        ,' Server to `.               |          |
+ |   (   tion Data   +-----+    Server     )   +--+    Server     )              |          |
+ |    `.  Package  ,'       `.   (C2S)   ,'    |   `.   (S2S)   ,'               |          |
+ |      `---------'           `----+----'      |     `---------'                 |          |
+ |                                 |           |                                 |          |
+ |                                 |           |                                 |          |
+ |                                 |           |                                 |          |
+ |                            ,----+----.      |     ,---------.                 |          |
+ |                          ,'           `+----+   ,'           `.               |          |
+ |                         (    Router     +------+   Resolver    )              |          |
+ |                          `.            +----+   `.           ,'               |          |
+ |                            `----+----'      |     `---------'                 |          |
+ |                                 |           |                                 |          |
+ |                                 |           |                                 |          |
+ |                                 |           |                                 |          |
+ |                                 |           |                                 |          |
+ |      ,---------.           ,----+----.      |                            ,----+----.     |
+ |    ,'Application`.       ,'  Session  `.    |                          ,'  Foreign  `.   |
+ |   (     Data      +-----+    Manager    )   +-------------------------+      IM       )  |
+ |    `.  Package  ,'       `.   (SM)    ,'                               `.  Gateway  ,'   |
+ |      `---------'           `---------'                                   `---------'     |
+ `------------------------------------------------------------------------------------------'
                                              SVR 1
-}}}
+
 
 '''N''' Note: Jabberd 2 Relies on External Packages
     The diagram above shows all the components required for a functioning Jabberd 2 server in addition to one optional component, a Foreign IM Gateway. Foreign IM Gateways are not included with the Jabberd 2 distribution. Packages for authentication and application data are also not included with the Jabberd 2 Distribution. Instead, Jabberd 2 connects to third-party data and authentication packages that must be installed in order for Jabberd to function. 
@@ -214,7 +214,7 @@ Jabberd employs data handling that allows for mapping to various data packages. 
 Each collection holds one or more data objects. Each of these data objects is a tuple consisting of a key, value and type. Key is a string that specifies the kind of data being held. Value is the data being held, and type is the is the data type, i.e. Boolean, integer, string, etc. The diagram below shows how these objects are related.
 
 '''Figure 13.4.''' Jabberd Data Objects:
-{{{
+
                   +--------------+
                   |  Collection  |
               +--------------+---+
@@ -240,7 +240,7 @@ Each collection holds one or more data objects. Each of these data objects is a 
         | Type              |
         |                   |
         +-------------------+               
-}}}
+
 
 == 3.5. Jabberd 2 Data Structure (for MySQL) ==
 
@@ -286,111 +286,10 @@ Each of the above tables represents a collection type in Jabberd. Note that the 
 Descriptions for the Jabberd tables (as they exist in MySQL) appear in the diagram below:
 
 '''Figure 13.5.2.''' Jabberd Table Descriptions:
-{{{
-                                            MySQL Table Descriptions
-+------------------------------------------------------------------------------------------------------------+
-|                                                                                                            |
-|  +-------------------------------+       +-----------------------+       +------------------------------+  |
-|  | active                        |       | authreg               |       | disco-items                  |  |
-|  +-------------------------------+       +-----------------------+       +------------------------------+  |
-|  |                               |       |                       |       |                              |  |
-|  +-------------------------------+       +-----------------------+       +------------------------------+  |
-|  | collection-owner: TEXT        |       | username: TINYTEXT    |       | collection-owner: TEXT       |  |
-|  | object-sequence:  BIGINT(20)  |       | realm:    TINYTEXT    |       | object-sequence:  BIGINT(20) |  |
-|  | time:             INTEGER(11) |       | password: TINYTEXT    |       | jid:              TEXT       |  |
-|  |                               |       | token:    VARCHAR(10) |       | name:             TEXT       |  |
-|  +-------------------------------+       | sequence: INTEGER(11) |       | node:             TEXT       |  |
-|  |                               |       | hash:     VARCHAR(40) |       |                              |  |
-|  +-------------------------------+       |                       |       +------------------------------+  |
-|                                          +-----------------------+       |                              |  |
-|                                          |                       |       +------------------------------+  |
-|                                          +-----------------------+                                         |
-|                                                                                                            |
-|                                                                                                            |
-|  +-------------------------------+   +------------------------------+    +-------------------------------+ |
-|  | logout                        |   | motd-message                 |    | motd-times                    | |
-|  +-------------------------------+   +------------------------------+    +-------------------------------+ |
-|  |                               |   |                              |    |                               | |
-|  +-------------------------------+   +------------------------------+    +-------------------------------+ |
-|  | collection-owner: TEXT        |   | collection-owner: TEXT       |    | collection-owner: TEXT        | |
-|  | object-sequence:  BIGINT(20)  |   | object-sequence:  BIGINT(20) |    | object-sequence:  BIGINT(20)  | |
-|  | time:             INTEGER(11) |   | xml:              TEXT       |    | time:             INTEGER(11) | |
-|  |                               |   |                              |    |                               | |
-|  +-------------------------------+   +------------------------------+    +-------------------------------+ |
-|  |                               |   |                              |    |                               | |
-|  +-------------------------------+   +------------------------------+    +-------------------------------+ |
-|                                                                                                            |
-|                                                                                                            |
-|  +------------------------------+    +-------------------------------+   +------------------------------+  |
-|  | privacy-default              |    | privacy-items                 |   | private                      |  |
-|  +------------------------------+    +-------------------------------+   +------------------------------+  |
-|  |                              |    |                               |   |                              |  |
-|  +------------------------------+    +-------------------------------+   +------------------------------+  |
-|  | collection-owner: TEXT       |    | collection-owner: TEXT        |   | collection-owner: TEXT       |  |
-|  | object-sequence:  BIGINT(20) |    | object-sequence:  BIGINT(20)  |   | object-sequence:  BIGINT(20) |  |
-|  | default:          TEXT       |    | list:             TEXT        |   | ns:               TEXT       |  |
-|  |                              |    | type:             TEXT        |   | xml:              TEXT       |  |
-|  +------------------------------+    | value:            TEXT        |   |                              |  |
-|  |                              |    | deny:             TINYTEXT(4) |   +------------------------------+  |
-|  +------------------------------+    | order:            INTEGER(11) |   |                              |  |
-|                                      | block:            INTEGER(11) |   +------------------------------+  |
-|                                      |                               |                                     |
-|                                      +-------------------------------+                                     |
-|                                      |                               |                                     |
-|                                      +-------------------------------+                                     |
-|                                                                                                            |
-|                                                                                                            |
-|  +------------------------------+    +------------------------------+    +-------------------------------+ |
-|  | queue                        |    | roster-groups                |    | roster-items                  | |
-|  +------------------------------+    +------------------------------+    +-------------------------------+ |
-|  |                              |    |                              |    |                               | |
-|  +------------------------------+    +------------------------------+    +-------------------------------+ |
-|  | collection-owner: TEXT       |    | collection-owner: TEXT       |    | collection-owner: TEXT        | |
-|  | object-sequence:  BIGINT(20) |    | object-sequence:  BIGINT(20) |    | object-sequence:  BIGINT(20)  | |
-|  | xml:              TEXT       |    | jid:              TEXT       |    | jid:              TEXT        | |
-|  |                              |    | group:            TEXT       |    | name:             TEXT        | |
-|  +------------------------------+    |                              |    | to:               TINYTEXT(4) | |
-|  |                              |    +------------------------------+    | from:             TINYTEXT(4) | |
-|  +------------------------------+    |                              |    | ask:              INTEGER(11) | |
-|                                      +------------------------------+    |                               | |
-|                                                                          +-------------------------------+ |
-|                                                                          |                               | |
-|                                                                          +-------------------------------+ |
-|                                                                                                            |
-|                                                                                                            |
-|  +-------------------------------+   +------------------------------+                                      |
-|  | vacation-settings             |   | vcard                        |                                      |
-|  +-------------------------------+   +------------------------------+                                      |
-|  |                               |   |                              |                                      |
-|  +-------------------------------+   +------------------------------+                                      |
-|  | collection-owner: TEXT        |   | collection-owner: TEXT       |                                      |
-|  | object-sequence:  BIGINT(20)  |   | object-sequence:  BIGINT(20) |                                      |
-|  | start:            INTEGER(11) |   | fn:               TEXT       |                                      |
-|  | end:              INTEGER(11) |   | nickname:         TEXT       |                                      |
-|  | message:          TEXT        |   | url:              TEXT       |                                      |
-|  |                               |   | tel:              TEXT       |                                      |
-|  +-------------------------------+   | email:            TEXT       |                                      |
-|  |                               |   | title:            TEXT       |                                      |
-|  +-------------------------------+   | role:             TEXT       |                                      |
-|                                      | bday:             TEXT       |                                      |
-|                                      | desc:             TEXT       |                                      |
-|                                      | n-given:          TEXT       |                                      |
-|                                      | n-family:         TEXT       |                                      |
-|                                      | adr-street:       TEXT       |                                      |
-|                                      | adr-extadd:       TEXT       |                                      |
-|                                      | adr-locality:     TEXT       |                                      |
-|                                      | adr-region:       TEXT       |                                      |
-|                                      | adr-pcode:        TEXT       |                                      |
-|                                      | adr-country:      TEXT       |                                      |
-|                                      | org-orgname:      TEXT       |                                      |
-|                                      | org-orgunit:      TEXT       |                                      |
-|                                      |                              |                                      |
-|                                      +------------------------------+                                      |
-|                                      |                              |                                      |
-|                                      +------------------------------+                                      |
-|                                                                                                            |
-+------------------------------------------------------------------------------------------------------------+
-}}}
+https://github.com/Jabberd2/jabberd2/blob/master/tools/db-setup.mysql 
+
+https://github.com/Jabberd2/jabberd2/blob/master/tools/db-setup.pgsql
+
 
 ----
 © 2003 Will Kamishlian and Robert Norris
