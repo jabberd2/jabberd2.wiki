@@ -250,34 +250,7 @@ Jabberd Data handling becomes clearer as we see it applied to the MySQL data pac
 
 The following is a list of MySQL tables for a deployment that uses Jabberd for both its authentication and its application data package (authreg and db, respectively):
 
-active
-    Stores date/time upon which each account first became active. 
-authreg
-    Contains authentication information, including username, realm and password. 
-disco-items
-    Stores persistent discovery information so that it is available for offline retrieval. 
-logout
-    Stores JID and timestamp for most recent user log out. 
-motd-message
-    Stores message of the day (MOTD) in XML format. 
-motd-times
-    Records JID's and timestamps for receipt of MOTD. 
-privacy-default
-    Stores the name of the current list in use for a user so it can be made active on startup. 
-privacy-items
-    Stores user privacy lists (blacklists/whitelists). 
-private
-    Provides private XML storage for uses such as user preferences or bookmarks. 
-queue
-    Stores queued messages in XML format. 
-roster-groups
-    Stores user roster items only for those roster items that have an assigned group. 
-roster-items
-    Stores user roster items, including authorization status. 
-vacation-settings
-    Handles vacation settings, including start, end and message. 
-vcard
-    Stores vcard information. 
+[[SQLTablesDoc|SQL Tables Documentation]]
 
 Each of the above tables represents a collection type in Jabberd. Note that the authreg table handles the authentication aspect for Jabberd when MySQL is used as the authentication data package.
 
