@@ -103,7 +103,9 @@ example
 Handles vacation settings, including start, end and message. 
 
 == vcard ==
-Stores vcard information. 
+Stores vcard information. User profile information
+
+Used by: mod_iq_vcard
  collection-owner - owner JID 
  object-sequence  - auto increment number
  fn               - full name
