@@ -124,17 +124,17 @@ Figure 13.2 shows how these components communicate and how they are generally lo
 
 '''Figure 13.2.''' Jabberd Deployment Diagram (Component Level View):
 
-                                PC 1                   SVR 2                  SVR 3
-                         .-----------------.    .-----------------.    .-----------------.
-                         |                 |    |                 |    |                 |
-                         |   ,---------.   |    |   ,---------.   |    |   ,---------.   |
-                         | ,'           `. |    | ,'           `. |    | ,'  Foreign  `. |
-                         |( Jabber Client )|    |( Jabber Server )|    |(      IM       )|
-                         | `.           ,' |    | `.           ,' |    | `.  System   ,' |
-                         |   `----+----'   |    |   `----+----'   |    |   `----+----'   |
-                         `--------+--------'    `--------+--------'    `--------+--------'
-                                  |                      |                      |
-                                  |                      |                      |
+                                 PC 1                   SVR 2                  SVR 3
+                          .-----------------.    .-----------------.    .-----------------.
+                          |                 |    |                 |    |                 |
+                          |   ,---------.   |    |   ,---------.   |    |   ,---------.   |
+                          | ,'           `. |    | ,'           `. |    | ,'  Foreign  `. |
+                          |( Jabber Client )|    |( Jabber Server )|    |(      IM       )|
+                          | `.           ,' |    | `.           ,' |    | `.  System   ,' |
+                          |   `----+----'   |    |   `----+----'   |    |   `----+----'   |
+                          `--------+--------'    `--------+--------'    `--------+--------'
+                                   |                      |                      |
+                                   |                      |                      |
  .---------------------------------+----------------------+----------------------+----------.
  |                                 |                      |                      |          |
  |      ,---------.           ,----+----.            ,----+----.                 |          |
@@ -286,6 +286,7 @@ Each of the above tables represents a collection type in Jabberd. Note that the 
 Descriptions for the Jabberd tables (as they exist in MySQL) appear in the diagram below:
 
 '''Figure 13.5.2.''' Jabberd Table Descriptions:
+
 https://github.com/Jabberd2/jabberd2/blob/master/tools/db-setup.mysql 
 
 https://github.com/Jabberd2/jabberd2/blob/master/tools/db-setup.pgsql
