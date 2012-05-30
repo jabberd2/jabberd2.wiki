@@ -104,3 +104,49 @@ Handles vacation settings, including start, end and message.
 
 == vcard ==
 Stores vcard information. 
+ collection-owner - owner JID 
+ object-sequence  - auto increment number
+ fn               - full name
+ nickname         - nickname
+ url              - homepage
+ tel              - telephone number
+ email            - email address
+ jabberid         - ?
+ mailer           - ?
+ title            - title
+ role             - ?
+ bday             - birthday
+ tz               - timezone
+ n-family         - 
+ n-given          -
+ n-middle         -
+ n-prefix         -
+ n-suffix         -
+ adr-street       - street address
+ adr-extadd       -
+ adr-pobox        - P.O. Box
+ adr-locality     - Locality
+ adr-region       - Region
+ adr-pcode        -  
+ adr-country      - Country
+ geo-lat          - geo latitude
+ geo-lon          - geo longitude
+ org-orgname      - organization name
+ org-orgunit      - organization unit
+ agent-extval     - ?
+ sort-string      - ?
+ desc             - description
+ note             - note
+ uid              - linux uid?
+ photo-type       - photo-type (image/jpeg,...)
+ photo-binval     - base64 coded image
+ photo-extval     - ?
+ logo-type        - ?
+ logo-binval      - ?
+ logo-extval      - ?
+ sound-phonetic   - ?
+ sound-binval     - ?
+ sound-extval     - ?
+ key-type         -
+ key-cred         -
+ rev              -
