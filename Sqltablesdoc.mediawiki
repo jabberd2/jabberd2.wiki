@@ -32,11 +32,18 @@ example
 
 
 
-== disco-items ==
+== disco-items (DEPRECATED?)==
 Stores persistent discovery information so that it is available for offline retrieval. 
+
 
 == logout == 
 Stores JID and timestamp for most recent user log out. 
+
+Used by: mod_iq_last
+ collection-owner - owner JID 
+ object-sequence  - auto increment number
+ time             - logout time
+
 
 == motd-message ==
 Stores message of the day (MOTD) in XML format. 
@@ -54,7 +61,12 @@ Stores user privacy lists (blacklists/whitelists).
 Provides private XML storage for uses such as user preferences or bookmarks. 
 
 == queue ==
-Stores queued messages in XML format. 
+Offline message queue. Stores queued messages in XML format. 
+
+Used by: mod_offline
+ collection-owner -  owner JID 
+ object-sequence  -  auto increment number
+ xml              -  Stores queued messages in XML format. 
 
 == roster-groups ==
 Stores user roster items only for those roster items that have an assigned group. 
