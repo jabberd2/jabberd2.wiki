@@ -1,6 +1,8 @@
 == active ==
 Stores date/time upon which each account first became active.
- collection-owner - JID like someone@jabber.org
+
+Used by: core
+ collection-owner - owner JID 
  object-sequence  -  auto increment number
  time  - Stores date/time upon which each account first became active 
 
@@ -14,6 +16,7 @@ example
 
 
 == authreg == 
+c2s authentication/registration table.
 Contains authentication information, including username, realm and password. 
  username - login name
  realm    - domain
@@ -58,6 +61,26 @@ Stores user roster items only for those roster items that have an assigned group
 
 == roster-items ==
 Stores user roster items, including authorization status. 
+
+Used by: mod_roster
+ collection-owner -  owner JID 
+ object-sequence  -  auto increment number
+ jid              -  JID contact person
+ name             -  name of the person
+ to               - authorization to
+ from             - authorization from
+ ask              - ask authorization
+
+example
+ mysql> select * from `roster-items` where `collection-owner`='cervenka@ipex.cz';
++------------------+-----------------+-----------------------+-----------------------+------+------+------+
+| collection-owner | object-sequence | jid                   | name                  | to   | from | ask  |
++------------------+-----------------+-----------------------+-----------------------+------+------+------+
+| neo@example.org |            5704 | bunny@matrix.cz        |  Jitka Mala           |    1 |    1 |    0 |
+| neo@example.org |            5712 | orfeus@dot.com         |  Ivan Mladek          |    1 |    1 |    0 |
+| neo@example.org |            5711 | andrea@example.org     |  Andrea Farna         |    1 |    1 |    0 |
+
+
 
 == vacation-settings ==
 Handles vacation settings, including start, end and message. 
