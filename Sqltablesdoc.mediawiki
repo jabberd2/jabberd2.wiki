@@ -59,6 +59,23 @@ Stores queued messages in XML format.
 == roster-groups ==
 Stores user roster items only for those roster items that have an assigned group. 
 
+Used by: mod_roster
+ collection-owner -  owner JID 
+ object-sequence  -  auto increment number
+ jid              -  JID contact person 
+ group            -  group which belongs to
+
+example
+ mysql> select * from `roster-groups`;
+ +------------------+-----------------+-----------------------+------------+
+ | collection-owner | object-sequence | jid                   | group      |
+ +------------------+-----------------+-----------------------+------------+
+ | me@there.org     |            5461 | alabama@holiday.pl    | Friend     |
+ | me@there.org     |            5460 | goodworker@athome.cz  | Workers    |
+ | neo@outside.org  |            5462 | alabama@holiday.pl    | Friend     |
+ | neo@outside.org  |            5463 | goodworker@athome.cz  | Workers    |
+
+
 == roster-items ==
 Stores user roster items, including authorization status. 
 
