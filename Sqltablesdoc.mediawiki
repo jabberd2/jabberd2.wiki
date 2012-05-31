@@ -137,7 +137,7 @@ example
               xml: NAD<route xmlns='http://jabberd.jabberstudio.org/ns/component/1.0' to='sm' from='c2s'> <presence xmlns='jabber:client' xmlns:sc='http://jabberd.jabberstudio.org/ns/session/1.0' type='unavailable' id='81' sc:c2s='14' sc:sm='ajskdajskd'><x xmlns='vcard-temp:x:update'><photo/></x></presence></route>
 
 
-== vacation-settings ==
+== vacation-settings (OBSOLETED) ==
 Handles vacation settings, including start, end and message. 
 
 Used by: mod_vacation
