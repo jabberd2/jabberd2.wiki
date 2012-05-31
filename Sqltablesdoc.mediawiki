@@ -59,6 +59,11 @@ Stores user privacy lists (blacklists/whitelists).
 
 == private ==
 Provides private XML storage for uses such as user preferences or bookmarks. 
+ collection-owner - owner JID 
+ object-sequence  - auto increment number
+ ns               - ?
+ xml              - ?
+
 
 == queue ==
 Offline message queue. Stores queued messages in XML format. 
