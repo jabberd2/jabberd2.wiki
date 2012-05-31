@@ -109,6 +109,27 @@ example
  | neo@example.org |            5712 | orfeus@dot.com         |  Ivan Mladek          |    1 |    1 |    0 |
  | neo@example.org |            5711 | andrea@example.org     |  Andrea Farna         |    1 |    1 |    0 |
 
+== status ==
+Users statuses
+
+Used by: mod_status
+ collection-owner -  owner JID 
+ object-sequence  -  auto increment number
+ status           - jabber status (online,offline,...)
+ show             - ?
+ last-login       - last login time
+ last-logout      - last logout time
+ xml              - data
+
+example
+ mysql> select * from status\G;
+ collection-owner: josef.novak@nekde.cz
+  object-sequence: 1858
+           status: offline
+             show:
+       last-login: 1318318357
+      last-logout: 1318318489
+              xml: NAD<route xmlns='http://jabberd.jabberstudio.org/ns/component/1.0' to='sm' from='c2s'> <presence xmlns='jabber:client' xmlns:sc='http://jabberd.jabberstudio.org/ns/session/1.0' type='unavailable' id='81' sc:c2s='14' sc:sm='ajskdajskd'><x xmlns='vcard-temp:x:update'><photo/></x></presence></route>
 
 
 == vacation-settings ==
