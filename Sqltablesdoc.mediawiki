@@ -114,6 +114,15 @@ example
 == vacation-settings ==
 Handles vacation settings, including start, end and message. 
 
+Used by: mod_vacation
+ collection-owner - owner JID 
+ object-sequence  - auto increment number
+ start            - start date of vacation
+ end              - end of vacation
+ message          - vacation message
+
+
+
 == vcard ==
 Stores vcard information. User profile information
 
