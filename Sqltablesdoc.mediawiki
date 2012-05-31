@@ -58,11 +58,15 @@ Stores the name of the current list in use for a user so it can be made active o
 Stores user privacy lists (blacklists/whitelists). 
 
 == private ==
-Provides private XML storage for uses such as user preferences or bookmarks. 
+Provides private XML storage for uses such as user preferences or bookmarks. Private storage JEP.
+
+Client may store chunks of XML in a given namespace.
  collection-owner - owner JID 
  object-sequence  - auto increment number
- ns               - ?
- xml              - ?
+ ns               - namespace
+ xml              - XML
+
+
 
 
 == queue ==
