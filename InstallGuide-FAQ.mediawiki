@@ -1,39 +1,6 @@
 Go up: [[ParentWiki]]
 
 = Frequently Asked Questions =
-== Jabberd 2 FAQ ==
-== [[General|InstallGuide-FAQ#general]]==
-    * I've read the guide and the FAQ; however, I still have a question. Where can I search for answers?
-    * Where is the Jabberd 2 homepage?
-    * There's a feature that I'd like to see included with Jabberd 2. Where should I post my suggestion?
-    * I think I've found a bug in Jabberd 2. Where should I post this information?
-    * How does Jabberd 2 handle multiple domains?
-    * When will components be available for Jabberd 2?
-    * How do I get existing components to work with Jabberd 2?
-
-== Client-Side Issues ==
-    * I just created a user in the database. Why can't I login as the user I just created?
-
-== Building and Installation ==
-    * Why does configuration fail to find my MySQL installation?
-    * Where can I find packages (RPM's, Debian, etc.) for Jabberd 2?
-    * When configuring Jabberd 2 stable 3, why does configure say it cannot find Libidn?
-    * When configuring Jabberd 2 Stable 3, why can't configure find MySQL (or other package) that worked fine with a previous release?
-    * Why does Jabberd 2 stable 3 crash after a successful configure and build?
-
-== Database Specific ==
-    * Why do login and user-create fail on my installation using PostgreSQL?
-    * Why does ./configure fail to find my Berkeley DB installation?
-    * When working in the MySQL console, why can't I query table names that are hyphenated?
-    * I just installed Jabberd 2 stable 3. Why do I get errors stating that the database connection to MySQL failed?
-
-== System Specific ==
-    * On Redhat, why does ./configure fail to find MySQL?
-    * On Redhat 9, why does the build crash after a successful configure?
-    * On Redhat, why does ./configure fail to find Berkeley DB even when I specify a path to it?
-    * On Mandrake, why does ./configure fail with the error that mysql (or pgsql)cannot be found?
-    * On a clean Debian install, why does ./configure fail to find MySQL?
-
 == General == 
 
 Q. I've read the guide and the FAQ; however, I still have a question. Where can I search for answers?
@@ -122,41 +89,9 @@ Q. When working in the MySQL console, why can't I query table names that are hyp
 
               {{{select `collection-owner`, `object-sequence`, `jid`, `group` from `roster-groups`;}}}
 
-Q. I just installed Jabberd 2 stable 3. Why do I get errors stating that the database connection to MySQL failed?
-
-A. Jabberd 2 stable 3 connects to the MySQL server socket at /tmp/mysql.sock. The default socket when installing MySQL from source is /var/lib/mysql/mysql.sock. You will need to create a symlink to {{{/tmp/mysql.sock}}} if it does not exist:
-
-              {{{ln -s /var/lib/mysql/mysql.sock /tmp/mysql.sock}}}
 
 == System Specific ==
-=== Redhat === #redhat-specific
-Q. On Redhat, why does ./configure fail to find MySQL?
-
-A. The most likely reason for ./configure to fail on Redhat is that Redhat ships with a MySQL installation that does not include the development libraries required by Jabberd 2. See the MySQL question under Building and Installation above. The second reason that ./configure might fail is that Redhat stores the MySQL libraries and include files separately. Run ./configure with both paths (as below) to identify both locations:
-
-              {{{./configure --with-mysql=/usr/include/mysql:/usr/lib/mysql}}}
-
-Q. On Redhat 9, why does the build crash after a successful configure?
-
-A. The most likely reason for the build to crash on Redhat 9 is that RH 9 ships with its own version of Kerberos. The OpenSSL libraries are found when ./configure is run. However, Kerberos references cause the Jabberd 2 build to crash.
-
-There is an easy work around for this problem. Execute the command below before running ./configure :
-
-               {{{export CFLAGS="-I/usr/kerberos/include"}}}
-
-Q. On Redhat, why does ./configure fail to find Berkeley DB even when I specify a path to it?
-
-A. If ./configure cannot find Berkeley DB, it may be because libpthreads is not linked. Run ./configure as below to fix this:
-
-              {{{./configure [options] LDFLAGS=-lpthread}}}
-
-=== Mandrake ===
-
-Q. On Mandrake, why does ./configure fail with the error that mysql (or pgsql)cannot be found?
-    A. Either the database include files or library files cannot be found by ./configure. To fix this, run ./configure with the paths to both as below (replacing "mysql" with "pgsql" for PostgreSQL installations):
-
-              {{{./configure --with-mysql=/usr/include/mysql:/usr/lib/mysql}}}
-
+=== Redhat === 
 === Debian ===
 
 Q. On a clean Debian install, why does ./configure fail to find MySQL?
