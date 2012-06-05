@@ -145,11 +145,11 @@ Figure 13.2 shows how these components communicate and how they are generally lo
  |                                 |           |                                 |          |
  |                                 |           |                                 |          |
  |                                 |           |                                 |          |
- |                            ,----+----.      |     ,---------.                 |          |
- |                          ,'           `+----+   ,'           `.               |          |
- |                         (    Router     +------+   Resolver    )              |          |
- |                          `.            +----+   `.           ,'               |          |
- |                            `----+----'      |     `---------'                 |          |
+ |                            ,----+----.      |                                 |          |
+ |                          ,'           `+----+                                 |          |
+ |                         (    Router     )                                     |          |
+ |                          `.            +----+                                 |          |
+ |                            `----+----'      |                                 |          |
  |                                 |           |                                 |          |
  |                                 |           |                                 |          |
  |                                 |           |                                 |          |
@@ -176,9 +176,9 @@ The Router is the backbone of the Jabberd server. It accepts connections from Ja
 
 The S2S (Server to Server) component handles communications with external servers. S2S passes packets between other components and external servers, and it performs dialback to authenticate remote Jabber servers.
 
-=== 13.2.3. Resolver ===
+=== 13.2.3. Resolver(deprecated) ===
 
-The Resolver acts in support of the S2S component. The Resolver resolves hostnames for S2S as part of dialback authentication.
+The Resolver was replaced by udns which is an asynchronous DNS resolver library. Thus resolver code was integrated to s2s component and resolver binary was removed.
 
 === 13.2.4. SM ===
 
