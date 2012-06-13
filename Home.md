@@ -4,6 +4,7 @@ Welcome to the jabberd2 wiki!
 * [Installation Guide](wiki/InstallGuide)
 * [Jabberd 2 Architecture](wiki/InstallGuide-Jabberd2Architecture)
 * [SQL Tables Documentation] (wiki/SQLTablesDoc)
+* [Success Stories] (wiki/SuccessStories)
 
 # Addons 
 * [Multi User Conferencing (MU-Conference)] (wiki/InstallGuide-MU-Conferencing)
