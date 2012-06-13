@@ -171,9 +171,9 @@ I also enabled message logging. Not that I care what people are doing on the IM 
 * Change <id>....</id> to your domain part of your user's domain (windows.local)
 * Change <driver>....</driver> to mysql
 * Uncomment <driver type='vcard'>ldapvcard</driver>
-* Setup <mysql><user>...</user><pass>...</pass></mysql>
+* Setup <mysql> <user>...</user><pass>...</pass></mysql>
 * Setup <ldapvcard>
-
+ <nowiki>
   <uri>ldap://dc1.windows.local/</url>
 
   <!-- I don't see any reason not to use the same bogus AD account I tied the SPN to 
@@ -185,7 +185,7 @@ I also enabled message logging. Not that I care what people are doing on the IM 
   <uidattr>userPrincipalName</uidattr>
   <objectclass>user</objectclass>
   <!-- <pwattr>userPassword</pwattr> -->
-  <basedn>DC=WINDOWS,DC=LOCAL</basedn>
+  <basedn>DC=WINDOWS,DC=LOCAL</basedn></nowiki>
 
 (I haven't yet been able to get the published groups to work.)
 
@@ -275,53 +275,47 @@ These are modified versions I found in the sid package for jabberd2-2.2.8, but t
  # user and group
  USER=jabber
  GROUP=jabber
- 
  # run router
  ROUTER_RUN=1
- 
  # run resolver
  RESOLVER_RUN=1
-
  # run sm
  SM_RUN=1
-
  # run s2s
  S2S_RUN=1
-
  # run c2s
  C2S_RUN=1
-
  # keytab
  KEYTAB=/path/to/xmpp.keytab
 
 /etc/init.d/jabberd2
 ========================================
 
-#!/bin/sh
-### BEGIN INIT INFO
-# Provides:          jabberd2
-# Required-Start:    $network $named $remote_fs mysql
-# Required-Stop:     $network $named $remote_fs mysql
-# Default-Start:     2 3 4 5
-# Default-Stop:      0 1 6
-# Short-Description: jabberd2 init script to start jabberd2 daemon
-### END INIT INFO
+ #!/bin/sh
+ ### BEGIN INIT INFO
+ # Provides:          jabberd2
+ # Required-Start:    $network $named $remote_fs mysql
+ # Required-Stop:     $network $named $remote_fs mysql
+ # Default-Start:     2 3 4 5
+ # Default-Stop:      0 1 6
+ # Short-Description: jabberd2 init script to start jabberd2 daemon
+ ### END INIT INFO
+ 
+ set -e
+ 
+ test -f /etc/default/jabberd2 && . /etc/default/jabberd2
+ 
+ COMPONENTDPATH=/etc/jabberd2/component.d
+ PIDPATH=/path/to/jabberd/pid/ 
 
-set -e
+ test -d ${COMPONENTDPATH} || exit 0
 
-test -f /etc/default/jabberd2 && . /etc/default/jabberd2
-
-COMPONENTDPATH=/etc/jabberd2/component.d
-PIDPATH=/path/to/jabberd/pid/
-
-test -d ${COMPONENTDPATH} || exit 0
-
-if [ ! -d ${PIDPATH} ]; then
+ if [ ! -d ${PIDPATH} ]; then
     mkdir -p ${PIDPATH}
     chown ${USER}:${GROUP} ${PIDPATH}
-fi
-
-case "$1" in
+ fi
+ 
+ case "$1" in
    start)
       echo -n "Starting Jabber services:"
       if [ -z "$2" ]; then
@@ -353,37 +347,35 @@ case "$1" in
       echo "   component = router|resolver|sm|s2s|c2s" >&2
       exit 1
    ;;
-esac
+ esac 
+ 
+ exit 0
 
-exit 0
 
-========================================
 
 /etc/jabberd2/component.d/
 10router, 30sm, 40s2s and 50c2s (just change @name@ to router/sm/s2s/c2s and @NAME@ to the same, but uppercase)
 
 This could be hacked further to start any of them by parsing $0. Also, it's a little flimsy not checking variables and whatnot.
 
-========================================
-#!/bin/sh
 
-set -e
+ #!/bin/sh
+ set -e
+ test -f /etc/default/jabberd2 && . /etc/default/jabberd2
 
-test -f /etc/default/jabberd2 && . /etc/default/jabberd2
+ NAME=@name@
+ COMMAND=/path/to/jabberd2/bin/${NAME}
+ PIDFILE=/path/to/jabberd2/pid/${NAME}.pid
+ CONFFILE=/path/to/jabberd2/config/${NAME}.xml
+ KRB5_KTNAME=${KEYTAB}
 
-NAME=@name@
-COMMAND=/path/to/jabberd2/bin/${NAME}
-PIDFILE=/path/to/jabberd2/pid/${NAME}.pid
-CONFFILE=/path/to/jabberd2/config/${NAME}.xml
-KRB5_KTNAME=${KEYTAB}
+ # exit now if we are not ment to run
+ test "${@NAME@_RUN}" != 0 || exit 0
+ 
+ # check for executable
+ test -f ${COMMAND} || exit 0
 
-# exit now if we are not ment to run
-test "${@NAME@_RUN}" != 0 || exit 0
-
-# check for executable
-test -f ${COMMAND} || exit 0
-
-case "$1" in
+ case "$1" in
    start)
       echo -n " ${NAME}"
       if [ ! `pidof ${COMMAND}` ]; then
@@ -407,7 +399,7 @@ case "$1" in
       echo "`basename $0` called with unknown option {$1}"
       exit 1
    ;;
-esac
+ esac
+ 
+ exit 0
 
-exit 0
-================================================
