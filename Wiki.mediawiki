@@ -267,9 +267,6 @@ Kill the four processes, read your logs, etc.
 
 These are modified versions I found in the sid package for jabberd2-2.2.8, but they need a little fixin.
 
-/etc/default/jabberd2
-
-========================================
 # /etc/default/jabberd2 - default values for jabberd2
 
  # user and group
@@ -289,8 +286,6 @@ These are modified versions I found in the sid package for jabberd2-2.2.8, but t
  KEYTAB=/path/to/xmpp.keytab
 
 /etc/init.d/jabberd2
-========================================
-
  #!/bin/sh
  ### BEGIN INIT INFO
  # Provides:          jabberd2
