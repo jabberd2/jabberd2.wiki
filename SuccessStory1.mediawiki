@@ -109,6 +109,8 @@ Clear it out
 
 == Build non-squeeze lib (udns) ==
 
+See [[Building-udns-Debian-packages]] or build from source:
+
 Download http://www.corpit.ru/mjt/udns/udns-0.2.tar.gz
 
 Unpack, ./configure && make
