@@ -28,6 +28,7 @@ This is the Jabberd 2 Installation and Administration Guide. Jump to the [[FAQ|I
 *  [[Automatic Startup and Shutdown Using an RCScript|InstallGuide-StartupShutdown]]
 *  [[Automatic Startup and Shutdown Using Daemontools|InstallGuide-Daemontools]]
 *  [[Primer on Transports and Jabberd2|InstallGuide-Transports]]
+*  [[Building udns Debian packages|Building-udns-Debian-packages]]
 
 == Alphabetical Table of Contents ==
 [[SubWiki(InstallGuide/,1)]]
