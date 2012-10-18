@@ -24,7 +24,7 @@ What features will require additional db fields?
 
 One table at present - authreg:
 
-{{{
+```
 CREATE TABLE `authreg` (
    `username` TEXT, KEY `username` (`username`(255)),
    `realm` TINYTEXT, KEY `realm` (`realm`(255)),
@@ -32,7 +32,7 @@ CREATE TABLE `authreg` (
    `token` VARCHAR(10),
    `sequence` INT,
    `hash` VARCHAR(40) );
-}}}
+```
 
 
 === sm (session manager storage) ===
@@ -47,7 +47,7 @@ Currently, sm tables are not normalized, i.e. there are several tables with coll
 
 Currently:
 
-{{{
+```
 CREATE TABLE `vcard` (
    `collection-owner` TEXT NOT NULL, KEY(`collection-owner`(255)),
    `object-sequence` BIGINT NOT NULL AUTO_INCREMENT, PRIMARY KEY(`object-sequence`),
@@ -70,7 +70,7 @@ CREATE TABLE `vcard` (
    `adr-country` TEXT,
    `org-orgname` TEXT,
    `org-orgunit` TEXT );
-}}}
+```
 
  * vcard fields are defined in JEP-0054.
  * However there are also some fields out there that aren't in JEP-0054, e.g. GENDER. Should 2.1 support these?
@@ -80,12 +80,12 @@ CREATE TABLE `vcard` (
 
 === queue (offline storage) ===
 
-{{{
+```
 CREATE TABLE `queue` (
    `collection-owner` TEXT NOT NULL, KEY(`collection-owner`(255)),
    `object-sequence` BIGINT NOT NULL AUTO_INCREMENT, PRIMARY KEY(`object-sequence`),
    `xml` MEDIUMTEXT );
-}}}
+```
 
  * Add changes to facilitate message expiry via database queries, e.g. add a message timestamp field, and a type of message field (message, subscription, etc.)
  * A hash of the message XML to aid in detecting duplicates - e.g. see Bugzilla#47 

@@ -18,13 +18,13 @@ Once the file is downloaded, extract the source code, change directory to the ne
 
 (As of June, 2007, the current version of mu-conference is 0.7)
 
-{{{
+```
 
    tar -xvf mu-conference_0.7.tar.gz
    cd mu-conference_0.7
    make
 
-}}}
+```
 
 Provided that all of the prerequisites are available on your system, the component will be built. The binary will be in the mu-conference_0.7/src directory. '''Note that the mu-conference project is a separate development effort from jabberd2. Please direct makefile errors or compilation issues to [https://gna.org/projects/mu-conference/ the mu-conference team].'''
 
@@ -38,11 +38,11 @@ These directories should be write accessible to the account under which the base
 
 Copy the default muc.xml file from the mu-conference_0.7 into the mu-conference_0.7/src/
 
-{{{
+```
 
    cp muc-default.xml src/muc.xml
 
-}}}
+```
 
 Edit {{{src/muc.xml}}} with your favorite text editor and modify the {{{<name>}}}, {{{<host>}}}, {{{<ip>}}}, {{{<port>}}}, {{{<secret>}}}, {{{<spool>}}}, {{{<log>}}} and {{{<sadmin>}}} tags.
 
@@ -60,7 +60,7 @@ The {{{<log>}}} tag should be changed to the directory you've decided you want t
 
 The {{{<pidfile>}}} tag should be changes to the file that you would like the component's pid to be written to.
 
-{{{
+```
 
   <name>conference.myjabber.server.org</name> <!-- the jid of your component -->
   <host>conference.myjabber.server.org</host> <!-- this should be the same as above -->
@@ -72,37 +72,37 @@ The {{{<pidfile>}}} tag should be changes to the file that you would like the co
   <logdir>/usr/local/var/jabberd/log</logdir> <!-- directory containing the debug log (the file is called mu-conference.log) -->
   <pidfile>/usr/local/var/jabberd/pid/mu-conference.pid</pidfile> <!-- file that will contain the PID of the process -->
 
-}}}
+```
 
 For the <sadmin> tag, as the comment in the configuration file suggests, add the <user> tags for the users that you would like to have administrative privileges for this component. (This becomes important for room creation and destruction, kicking users out of rooms and other functionality, as described in the configuration file.)
 
-{{{
+```
 
       <!-- lists of admins of the service, add a <user/> tag by admin -->
       <sadmin>
         <user>admin@jabber.org</user>
       </sadmin>
 
-}}}
+```
 
 The configuration file also documents how to add conference room information to a MySQL database, though this is not required (and probably not recommended, unless, as the comments suggest, you wish to have a web interface to show the conferences in use).
 
 Also, for testing purposes, you may desire to set the {{{<loglevel>}}} tag to 255 to record all debugging messages. Once testing is complete, it is strongly recommended that you revert to loglevel 124 (the default). 
 
-{{{
+```
 
      <loglevel>255</loglevel> <!-- log verbosity, 255 for very verbose, 0 for quiet -->
 
-}}}
+```
 
 == A.13.5 Test your configuration of mu-conference ==
 
 To test your deployment of the mu-conference component, execute the following command:
-{{{
+```
 
     src/mu-conference -c muc.xml
 
-}}}
+```
 
 Note that, since this is a component like the other (base) components of jabberd2, you should provide it some time to log in to the router and register itself as an available service to clients before attempting to test it. Once you believe this process is complete (check the jabberd2 router logs), use a client to create a conference room. 
 

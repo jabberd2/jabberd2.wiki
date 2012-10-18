@@ -24,9 +24,9 @@ Jabberd 2 can use MySQL, PostgreSQL or Berkeley DB to store its data. MySQL is t
 == A.0.1 Install packages ==
 
 === Fedora/Centos ===
-{{{
+```
  yum install jabberd
-}}}
+```
 note: for Centos you must enable EPEL repo (http://fedoraproject.org/wiki/EPEL)
 
 === Debian ===
@@ -51,11 +51,11 @@ Jabberd 2 requires Libidn version 0.3.0 or higher; if this is not installed on y
 
 You should create a specific jabber user and group to run the server:
 
-{{{
+```
       su
       groupadd jabber
       useradd -g jabber jabber
-}}}
+```
 
 Note that the above commands are intended as an example. The commands and parameters for adding a user and group may vary for your system. Consult your manuals if you have any doubt about these commands.
 
@@ -66,30 +66,30 @@ You should create directories for data, logging and PID's, and your jabber user 
 === A.1.5.1. Create Data Directory ===
 
 Create a directory to store the Jabberd database files (as superuser):
-{{{
+```
          mkdir -p /usr/local/var/jabberd/db
-}}}
+```
 === A.1.5.2. Create Log Directory ===
 
 Create a directory to store Jabberd log files (as superuser):
-{{{
+```
         mkdir -p /usr/local/var/jabberd/log
-}}}
+```
 === A.1.5.3 Create PID Directory ===
 
 Create a directory to store Jabberd PID files (as superuser):
 
-{{{
+```
         mkdir -p /usr/local/var/jabberd/pid
-}}}
+```
 
 === A.1.5.4. Set Ownership for Data and Log Directories ===
 
 Change the ownership of the directories created above (as superuser). If you used the locations specified above, enter the command:
 
-{{{
+```
         chown -R jabber:jabber /usr/local/var/jabberd
-}}}
+```
 
 == A.1.6. Install Jabberd 2 ==
 
@@ -104,49 +104,49 @@ Download the file referenced above into a convenient directory for building the 
 === A.1.6.2. Extract Jabberd Installation Files
 
 Change to the directory where you downloaded the file above and then extract the Jabberd 2 files by running the command:
-{{{
+```
         tar -zxvf jabberd-2.0s3.tar.gz
-}}}
+```
 
 === A.1.6.3 Configure the Jabberd Build
 
 Change to the directory created above:
 
-{{{
+```
         cd jabberd-2.0s3
         ./configure --enable-db  --disable-mysql
-}}}
+```
 
 The command above will configure your build to use Berkeley DB as the data store. You may also wish to enable debugging. To do this, add --enable-debug to the configuration options above. For help with configuration options, enter ./configure --help.
 
 === A.1.6.4. Build Jabberd
 
 Build Jabberd buy running the command:
-{{{
+```
 
         make
-}}}
+```
 === A.1.6.5. Install Jabberd
 
 Switch to the super-user:
 
-{{{
+```
         su
-}}}
+```
 
 Run make install:
 
-{{{
+```
         make install
-}}}
+```
 
 === A.1.5.6. Default File Locations ===
 
 Your Jabberd 2 installation is complete. Below is a listing of file locations for the default installation:
-{{{
+```
         /usr/local/etc    Jabberd Configuration Files
         /usr/local/bin    Jabberd Binaries (jabberd, c2s, resolver, router, s2s, sm)
-}}}
+```
 == A.1.7. Configure Server == 
 
 The most basic Jabberd configuration (when using Berkeley DB) requires a total of 4 configuration edits:
@@ -161,7 +161,7 @@ The configuration files are all found in /usr/local/etc/jabberd.
 === A.1.7.1. Set hostname ID in c2s.xml === 
 
 In c2s.xml edit the id tag under the section labelled local network configuration so that the id references a resolvable network name for your jabber server. For example, using the FQDN of somemachine.somedomain.com, your c2s.xml configuration would appear as below:
-{{{
+```
         <local>
           <!-- Who we identify ourselves as. This should correspond to the
                ID (host) that the session manager thinks it is. You can
@@ -176,40 +176,40 @@ In c2s.xml edit the id tag under the section labelled local network configuratio
                If no realm is specified, it will be set to be the same as the
                ID. -->
           <id>somemachine.somedomain.com</id> 
-}}}
+```
 Note that this id must be resolvable by the clients that will be connecting to your Jabberd server. Using an IP address as the id should work; however, this is strongly discouraged.
 
 === A.1.7.2. Set authreg module to use in c2s.xml === 
 
 Further down in c2s.xml is a section labeled Authentication/registration database configuration. This is where the authreg data module is specified. Edit the module tag so that Berkeley DB is specified as the Backend module to use. Throughout Jabberd configuration, Berkely DB is abbreviated to db. Therefore, you should edit the module tag as below:
-{{{
+```
         <!-- Authentication/registration database configuration -->
         <authreg>
           <!-- Backend module to use -->
           <module>db</module>      
-}}}
+```
 
 === A.1.7.3. Set hostname ID in sm.xml === 
 
 At the top of sm.xml is the id setting for hostname. Edit the id tag with the same hostname specified in section A.1.6.1 above:
-{{{
+```
         <sm>
           <!-- Our ID on the network. Users will have this as the domain part of
                their JID. If you want your server to be accessible from other
                Jabber servers, this ID must be resolvable by DNS.s
                (default: localhost) -->
           <id>somemachine.somedomain.com</id>      
-}}}
+```
 
 === A.1.7.4. Set storage module to use in sm.xml === 
 
 Further down in sm.xml is a section labeled Storage database configuration. This is where the storage data module is specified. Edit this section as below so that Berkely DB is specified as the storage data driver to use:
-{{{
+```
           <!-- Storage database configuration -->
           <storage>
             <!-- By default, we use the MySQL driver for all storage -->
             <driver>db</driver>        
-}}}
+```
 
 == A.1.8. Test Server ==
 
@@ -218,17 +218,17 @@ If you have created the logging and data directories specified above, you should
 === A.1.8.1. Starting Jabberd 2 === 
 
 Start your Jabberd 2 server by using the start up script:
-{{{
+```
         su
         su jabber
         /usr/local/bin/jabberd
-}}}
+```
 
 If your server fails to start, you can start Jabberd 2 with the debug option (note that this requires building Jabberd 2 with the debug option — see section A.1.5.3 above):
 
-{{{
+```
         /usr/local/bin/jabberd -D
-}}}
+```
 === A.1.8.2. Connecting to your Jabberd Server === 
 
 You should now be able to connect to your Jabberd server, and create a new account. Your account name should be something like someuser@somemachine.somedomain.com. If you are unable to connect, make certain that the hostname used (sections A.1.6.1 and A.1.6.3) is resolvable from the machine on which the client is running.

@@ -8,14 +8,14 @@ The router-users.xml file probably does not deserve its own section, except to e
 
 Once the default password in router-users.xml is changed, the corresponding passwords must be changed in the following files:
 
-{{{
+```
 
    sm.xml
    resolver.xml
    s2s.xml
    c2s.xml
 
-}}}
+```
 
 
 These passwords are found in the sections labeled Router connection configuration near the top of the above listed files. 

@@ -19,7 +19,7 @@ At first glance, this may seem to be more information than a new Jabberd 2 admin
 The Extensible Messaging and Presence Protocol (XMPP): Core draft provides an overview of how transports, known as gateways in XMPP parlance, work with a Jabber server.
 
 '''Figure A.11.1.''' Jabber Deployment Diagram (High Level View)*:
-{{{
+```
              PC 2                      SVR 2                     PC 3
       .-----------------.       .-----------------.       .-----------------.
       |                 |       |                 |       |                 |
@@ -57,11 +57,11 @@ The Extensible Messaging and Presence Protocol (XMPP): Core draft provides an ov
                                 `-----------------'       `-----------------'
                                        SVR 3                     PC 4
 
-}}}
+```
 '''Figure A.11.1.''' is adapted from XMPP Core Draft
 
 '''Figure A.11.2.''' Key to Deployment Diagrams:
-{{{
+```
                    Key for Deployment Diagrams
       +------------------------------------------------------+
       |                                                      |
@@ -84,7 +84,7 @@ The Extensible Messaging and Presence Protocol (XMPP): Core draft provides an ov
       |           Server                   (XML)             |
       |                                                      |
       +------------------------------------------------------+
-}}}
+```
 Essentially, a transport is a piece of software, which connects to a Jabber server and which allows client communication with a non-Jabber instant messaging system.
 
 == A.11.2. Enter Jabberd 1.4 ==
@@ -92,7 +92,7 @@ Essentially, a transport is a piece of software, which connects to a Jabber serv
 Transports for the Jabberd 1.4x series server are generally supplied as shared object files that are executed and run by the Jabber 1.4x server. Originally, these shared object files were loaded by the main Jabberd 1.4x process, and configuration for each transport was contained in the main Jabberd 1.4x configuration file. The diagram below shows how a Jabber 1.4x server might load and run a transport called yahoo.
 
 '''Figure A.11.3.''' Jabberd 1.4x Server Running a Transport Internally:
-{{{
+```
                                 .-----------------.
                                 |                 |
                                 |   ,---------.   |
@@ -122,7 +122,7 @@ Transports for the Jabberd 1.4x series server are generally supplied as shared o
                                 | `.   System  ,' |
                                 |   `---------'   |
                                 `-----------------'  
-}}}
+```
 Note that in these diagrams, the XML configuration files have been extremely simplified. The abbreviation "tx" stands for "transport".
 
 == A.11.3. Enter Linked Configuration Files ==
@@ -134,7 +134,7 @@ The idea behind linked configuration files is that the main Jabberd server does 
 Each transport exists as a separate Jabberd 1.4x process with its own configuration file. The configuration file for a transport contains the service information found in the main configuration file (ID, address, port and secret) in addition to configuration for the transport itself. Figure A.11.4. continues with the example above and shows how a separate Jabberd 1.4x process could be used to run a transport.
 
 '''Figure A.11.4.''' Jabberd 1.4x Server Running a Transport as a Separate Process:
-{{{
+```
                                 .-----------------.
                                 |                 |
                                 |   ,---------.   |
@@ -170,7 +170,7 @@ Each transport exists as a separate Jabberd 1.4x process with its own configurat
                                 | `.   System  ,' |
                                 |   `---------'   |
                                 `-----------------'
-}}}
+```
 The important thing to note in the above diagram is that the Jabberd 1.4x process running the transport does not make any client connections. All client connections are handled by the main Jabberd 1.4x server. The Jabberd 1.4x process handling the transport connects directly to the main Jabberd 1.4x server.
 
 The second thing to notice is that the Jabberd 1.4x process running the transport uses an abbreviated XML configuration file. This configuration file specifies a connection to the main Jabberd 1.4x server, it loads the transport shared object, and it configures the transport.
@@ -182,7 +182,7 @@ Jabberd 2 provides backwards compatibility for Jabberd 1.4x compatible transport
 Configuration for a Jabberd 2 transport running within a Jabberd 1.4x process is nearly identical to what the configuration would be if that transport were connecting to a Jabberd 1.4x server. The main differences are that for Jabberd 2, all transports connect to the router on port 5347, and all share the same secret. Figure A.11.5. shows how a Jabberd 2 server can connect with a transport running within a Jabberd 1.4x process.
 
 '''Figure A.11.5.''' Jabberd 2 Server Running a Transport as a Separate Jabberd 1.4x Process:
-{{{
+```
                                 .-----------------.
                                 |                 |
                                 |   ,---------.   |
@@ -218,7 +218,7 @@ Configuration for a Jabberd 2 transport running within a Jabberd 1.4x process is
                                 | `.   System  ,' |
                                 |   `---------'   |
                                 `-----------------'
-}}}
+```
 Note again that the Jabberd 1.4x process running the transport does not connect to clients. It connects with the router and therefore does not need access to the client ports of 5222 and 5223. Thus, the transport running on the Jabberd 1.4x process can run side-by-side with the Jabberd 2 server. Moreover, the Jabberd 2 server can run side-by-side with multiple Jabberd 1.4x processes running various transports.
 
 Note also that the Jabberd 2 server does not run the transport. The transport is started and run separately in a Jabberd 1.4x process, and it connects to the Jabberd 2 server over a TCP connection.
@@ -230,7 +230,7 @@ Section 5.8 of this guide explains how to use Jabberd 1.4x to provide transports
 The Jabber Component Runtime provides a wrapper for Jabber 1.4x compatible transports. Instead of running a legacy transport within a Jabberd 1.4x process, JCR can be used to create a binary file that runs a transport. Essentially, the JCR wrapper provides the services that a separate Jabberd 1.4x process would provide for a transport. Figure A.11.6. shows how Jabberd 2 can connect to a JCR wrapper running a transport.
 
 '''Figure A.11.6.''' Jabberd 2 Server Running a Transport Using JCR:
-{{{
+```
                                 .-----------------.
                                 |                 |
                                 |   ,---------.   |
@@ -266,7 +266,7 @@ The Jabber Component Runtime provides a wrapper for Jabber 1.4x compatible trans
                                 | `.   System  ,' |
                                 |   `---------'   |
                                 `-----------------'
-}}}
+```
 As is true for a transport running within a Jabberd 1.4x process, a transport running within a JCR wrapper runs separately from the Jabberd 2 server. Section 5.9 of this guide explains how to run a transport within a JCR wrapper.
 
 == A.11.6. Additional Information ==

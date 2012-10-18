@@ -44,22 +44,22 @@ The SSL key for Jabber clients is located in c2s.xml. Note that c2s.xml contains
 
 Uncomment the pemfile (your SSL key) location under the section labeled Local network configuration, and edit it for the location of your SSL key. Note that if your PEM file is in the default location of /usr/local/etc/jabberd/server.pem, you need only uncomment this section as below:
 
-{{{
+```
 <!-- File containing a SSL certificate and private key for client
 connections. If this is commented out, clients will not be 
 offered the STARTTLS stream extension --> 
 
 <pemfile>/usr/local/etc/jabberd/server.pem</pemfile> 
-}}}
+```
 
 The change above will enable STARTTLS on port 5222. Older Jabber clients use port 5223 for SSL enabled communications. If you wish to support SSL on port 5223, uncomment the ssl-port tags:
 
         {{{<ssl-port>5223</ssl-port>}}}
 
 You may also set per-domain STARTTLS certificates using the <id/> attribute:
-{{{
+```
 <id ... pemfile='/usr/local/etc/jabberd/server.pem' ... >
-}}}
+```
 
 Your server is now ready for STARTTLS/SSL connections. You need only restart the C2S component for the SSL change to take effect.
 
@@ -67,13 +67,13 @@ Your server is now ready for STARTTLS/SSL connections. You need only restart the
 
 To require STARTTLS communications, add the require-starttls attribute to <id/> tag as below:
 
-{{{ 
+```
          require-starttls
          If this is enabled, clients must do STARTTLS
          before they can authenticate. Until the stream is encrypted,
          all packets will be dropped.
          <id ... require-starttls='yes' ... />
-}}}
+```
 
 === 5.2.2. Assigning a Certificate for Use by Jabberd Components === 
 
@@ -87,7 +87,7 @@ Each of the five Jabberd components has its own configuration for encrypted comp
 
 '''P''' Parameter: SSL Key Location
     In each of the files above, uncomment the pemfile tag for router communications. In the router.xml file, the pemfile is specified under the section labeled Local network configuration. In each of the the remaining four configuration files above, the pemfile location is specified under the section labeled Router connection configuration. Uncomment this section and edit it to point to the location of your SSL key. For example, you would edit c2s.xml as below if you are using the default location for your SSL key:
-{{{
+```
 <!-- Router connection configuration -->
 <router> 
 <!-- IP/port the router is waiting for connections on --> 
@@ -104,7 +104,7 @@ Each of the five Jabberd components has its own configuration for encrypted comp
      made to establish an encrypted channel with the router. --> 
 
      <pemfile>/usr/local/etc/jabberd/server.pem</pemfile> 
-}}}
+```
 
 Restart your Jabberd server for the change to take effect.
 
@@ -120,14 +120,14 @@ To improve security for your Jabberd installation, you should change the passwor
 
 '''P''' Parameter: Router User and Password
     In order to change the password used for authentication by the router, first change the password in router-users.xml as below (replacing newpass with your new password):
-{{{
+```
  <users> 
     <user> 
       <name>jabberd</name> 
       <secret>newpass</secret> 
     </user> 
   </users>
-}}}
+```
 
 Then, change the password in each of sm.xml, s2s.xml and c2s.xml. In each of these files there are tags for the router user in the router section. Change the password as below (replacing newpass with your new password):
 
@@ -141,7 +141,7 @@ Then, change the password in each of sm.xml, s2s.xml and c2s.xml. In each of the
       <!-- Username/password to authenticate as --> 
       <user>jabberd</user>    <!-- default: jabberd --> 
       <pass>newpass</pass>     <!-- default: secret --> 
-}}}
+```
 
 Restart your Jabberd server for the change to take effect.
 
@@ -150,7 +150,7 @@ Note that you can assign a user and ID for each of the components if you wish.
 '''N''' Note: router.xml Must Be Edited If User Is Changed
 Note that the above edits describe how to change the router password only. If the user name in router-users.xml is changed, then the user listed in the acl section of router.xml must also be changed:
 
-{{{
+```
        <!-- Access control information --> 
        <aci> 
          <!-- The usernames listed here will get access to all restricted 
@@ -158,17 +158,17 @@ Note that the above edits describe how to change the router password only. If th
          <acl type='all'>
            <user>jabberd</user>
          </acl> 
-}}}
+```
 
 == 5.4. Creating an Administrative User ==
 
 Settings for administrative users are contained in the aci section of sm.xml. By default, the administrative user is admin@localhost. In order to enable an administrative user that can be accessed remotely, change the jid to a user of your own choosing as below:
 
-{{{
+```
    <acl type='all'>
      <jid>admin@lsomedomain.com</jid>
    </acl>      
-}}}
+```
 
 You will also need to create this user manually or from a Jabber client. When logged in, the administrative user will receive notices for user creation, and the administrative user will also be able to discover all online users, receive help requests, send MOTD's (messages of the day), etc.
 
@@ -182,9 +182,9 @@ By default, Jabberd set up allows public registration for all users, which is to
 
 Under the local IO configuration section, the <id/> section configures domains enabled. The existance of register-enable attribute allows public registrations. Removing the attribute will disable public registration:
 
-{{{
+```
    <id>example.com</id>
-}}}
+```
 
 Configurations using either PAM or OpenLDAP should disable public registration because Jabberd 2 does not support public registration via PAM or OpenLDAP.
 
@@ -192,9 +192,9 @@ Configurations using either PAM or OpenLDAP should disable public registration b
 
 There is one problem with the change above - the registration process is used to change user password. Disabling it, disallows password changes too. You may wish to reenable this:
 
-{{{
+```
    <id ...  password-change='true' ...>example.net</id>
-}}}
+```
 
 Note that this will have no effect when using PAM or OpenLDAP for authentication because these packages do not permit password changing via Jabberd. Restart your Jabberd server for the change to take effect.
 
@@ -209,10 +209,10 @@ Note that DNS SRV records are required only if your Jabberd server is running on
 
 There are 2 SRV records that can be created for a Jabberd installation:
 
-{{{
+```
 _xmpp-server._tcp.<domain>    ->    <host>.<domain>:5269
 _xmpp-client._tcp.<domain>    ->    <host>.<domain>:5222
-}}}
+```
 
 The first specify the host and the port for server-to-server (s2s) communications. The second listing above specifies host and port for unencrypted client communications (c2s).
 
@@ -220,10 +220,10 @@ The first specify the host and the port for server-to-server (s2s) communication
 
 The following are examples for creating a set of SRV records for the BIND server:
 
-{{{
+```
 _xmpp-server._tcp.some_domain.com. 86400 IN SRV 5 0 5269 host.some_domain.com.
 _xmpp-client._tcp.some_domain.com. 86400 IN SRV 5 0 5222 host.some_domain.com.
-}}}
+```
 
 Replace some_domain.com with your domain name and host with the name of the host, and do not omit the "." after the domain name.
 
@@ -231,10 +231,10 @@ Replace some_domain.com with your domain name and host with the name of the host
 
 TinyDNS does not have a format for SRV records; however, you can use Rob Mayoff's TinyDNS Record Maker to create TinyDNS SRV records. These TinyDNS SRV records were created for the host of host.some_domain.com using a priority of 10 and a weight of '0':
 
-{{{
+```
 :_xmpp-client._tcp.some_domain.com:33:\000\012\000\000\024\146\004host\013some_domain\003com\000
 :_xmpp-server._tcp.some_domain.com:33:\000\012\000\000\024\225\004host\013some_domain\003com\000
-}}}
+```
 
 Use TinyDNS Record Maker to create a set of records to be added to the TinyDNS data file.
 
@@ -270,7 +270,7 @@ The sub-sections below describe how to configure a David Sutton's MU Conference 
 
 When running a gateway or transport with Jabberd 1.4, the main Jabberd process handles XDB and logging functions. This is not the case when running such a component with Jabberd 2. Instead, the component should run in its own process, and the component should handle its own XDB and logging functions. That is to say that legacy components should be run in a process that is self-contained. Thus, if you have a component that is linked to a Jabberd 1.4. server, you should add an XDB section to the service configuration file:
 
-{{{
+```
     <xdb id="xdb"> 
       <host>conference.somedomain.com</host> 
 
@@ -282,7 +282,7 @@ When running a gateway or transport with Jabberd 1.4, the main Jabberd process h
         <spool>/usr/local/var/spool/jabber</spool> 
       </xdb_file>
     </xdb>
-}}}
+```
 
 The XDB section above specifies the hostname, the XDB module to load, and the location to write the spool file(s).
 
@@ -290,14 +290,14 @@ The XDB section above specifies the hostname, the XDB module to load, and the lo
 
 As noted above, the component configuration file must also contain a logging section. You might add a section like this to the configuration file for your linked component:
 
-{{{
+```
     <log id="muclog"> 
       <file>/usr/local/var/jabberd/log/muc.log</file> 
       <host/> 
       <logtype/> 
       <format>%d: [%t] (%h): %s</format> 
     </log>
-}}}
+```
 
 In the case of an MU Conference gateway, I have specified the log above as muc.log. Each service should have a separate log file.
 
@@ -305,19 +305,19 @@ In the case of an MU Conference gateway, I have specified the log above as muc.l
 
 The linked component should specify the IP address and port that the router is listening on. The default port for the router is 5347, so the beginning of the id section of your linked file would look something like this:
 
-{{{
+```
     <service id="muclinker"> 
       <uplink/> 
       <connect> 
         <ip>192.168.0.2</ip> <!-- IP Address of Router here --> 
         <port>5347</port>
-}}}
+```
 
 === 5.8.4. Shared Password === 
 
 The Jabberd 2 server uses a password for component connections. This password is similar to the shared secret that is used in Jabberd 1.4. Continuing with the example above, you should create a password for your legacy component to use. (In Jabberd 2, all legacy components share the same password with the router) This password, or secret, must be specified in your the configuration file for your linked component:
 
-{{{
+```
     <service id="muclinker">
       <uplink/>
       <connect>
@@ -326,11 +326,11 @@ The Jabberd 2 server uses a password for component connections. This password is
         <secret>ComponentPass</secret>
       </connect>
    </service>       
-}}}
+```
 
 This secret must also be specified in your router.xml file. The secret is set in the section labeled 'local network configuration':
 
-{{{
+```
  <!-- Local network configuration -->
  <local> 
    <!-- IP address to bind to (default: 0.0.0.0) -->
@@ -347,7 +347,7 @@ This secret must also be specified in your router.xml file. The secret is set in
 
         legacy components will be disabled. -->
    <secret>ComponentPass</secret> 
-}}}
+```
 
 Note that the password is specified with the secret tag in router.xml (as above), and not in the router-users.xml file.
 
@@ -355,7 +355,7 @@ Note that the password is specified with the secret tag in router.xml (as above)
 
 The router.xml file must also contain an alias for the linked component, and the router.xml file provides an example for uplinking an MSN transport. Add an alias section for the component to which you are linking. Continuing with the example above, this alias would be set as below in 'router.xml':
 
-{{{
+```
  <!-- Name aliases.
 
       Packets destined for the domain specified in the "name" attribute 
@@ -371,7 +371,7 @@ The router.xml file must also contain an alias for the linked component, and the
    --> 
    <alias name='conference.somedomain.com' target='muclinker'/> 
  </aliases>       
-}}}
+```
 
 Note that the alias references the DNS-resolvable name for the component, and the target references the service id as specified in the linked component XML file (as shown in Section 5.5.4).
 
@@ -379,7 +379,7 @@ Note that the alias references the DNS-resolvable name for the component, and th
 
 A working muc.xml file for MU Conferencing appears below:
 
-{{{
+```
  <jabber> 
 
    <service id="muclinker"> 
@@ -437,7 +437,7 @@ A working muc.xml file for MU Conferencing appears below:
    </xdb> 
 
  </jabber>
-}}}
+```
 
 '''C''' Checkpoint: Test Your Legacy Component
 Once your legacy component is set up, you should start up the component by running it in a Jabberd 1.4 process using a command similar to this:
@@ -474,10 +474,10 @@ JCR has one dependency, glib-2.0. You should check that this is installed on you
 
 Build the JCR library files after entering the JCR directory:
 
-{{{
+```
  cd jcr-0.2.4 
  make 
-}}}
+```
 
 I and others have noted that the build process produces errors starting with the word TERROR_. These errors did not prevent me from successfully using JCR.
 
@@ -485,24 +485,24 @@ I and others have noted that the build process produces errors starting with the
 
 Move the service package, in this case mu-conference-0.6.0.tar.gz, into the JCR directory, in this case jcr-0.2.4, and then untar the service package there:
 
-{{{
+```
  mv ../mu-conference-0.6.0.tar.gz ./ 
  tar -xzvf mu-conference-0.6.0.tar.gz 
-}}}
+```
 
 Copy the JCR library files (main.c and jcomp.mk) to the src directory of the service:
 
-{{{
+```
   cp src/main.c mu-conference-0.6.0/src/ 
   cp src/jcomp.mk mu-conference-0.6.0/src/ 
-}}}
+```
 
 Then cd to the src directory of the service and build the JCR component:
 
-{{{
+```
   cd mu-conference-0.6.0/src/ 
   make -f jcomp.mk 
-}}}
+```
 
 The build process should create a binary (in the mu-conference/src/ directory) called mu-conference. This binary provides the MU Conference service for Jabberd 2. Copy this binary to a bin directory, such as /usr/local/bin.
 
@@ -522,10 +522,10 @@ Where conference.somedomain.com is the host specified in mu_conf.xml, and linker
 
 Restart your Jabberd 2 server for the change to take effect, and then start the mu-conference binary:
 
-{{{
+```
   su jabber 
   /usr/local/bin/mu-conference -c /etc/jabberd/muc-conf.xml 
-}}}
+```
 
 Your Jabber users should now be able to browse the Public Chatrooms service, and they should be able to create and use group chatrooms. The mu-conference binary does not detach from the terminal when started. You may wish to use Daemon Tools to start mu-conference on boot.
 
@@ -563,11 +563,11 @@ The steps may seem complex; however, installation is actually straightforward, a
 
 Users-Agent relies on these three Perl modules:
 
-{{{     
+```
         Net::Jabber v1.30
         XML::Stream v1.18
         DBI
-}}}
+```
 
 For more information about these modules, see the CPAN site. The easiest way to install these, along with any dependencies, is to use Perl's CPAN.pm install tool. To install the Perl modules, enter the cpan shell by running this command (as super-user):
 
@@ -575,11 +575,11 @@ For more information about these modules, see the CPAN site. The easiest way to 
 
 If this is the first time you have used the cpan shell, you will enter an interactive setup script. Once finished, you will be ready to install the packages above (while still in the cpan shell):
 
-{{{
+```
  cpan> install Net::Jabber  
  cpan> install XML::Stream 
  cpan> install DBI
-}}}
+```
 
 Once these are installed, you are ready to install Users-Agent. If you ever need to install additional Perl modules, you can enter the cpan shell by using the command above (perl -MCPAN -e shell).
 
@@ -591,10 +591,10 @@ From your chosen directory, download the latest release of Users-Agent package f
 
 Untar the Users-Agent package, and then switch to the directory just created:
 
-{{{ 
+```
  tar -zxvf users-agent-1.1.tar.gz 
  cd users-agent-1.1 
-}}}
+```
 
 Users-Agent is now installed.
 
@@ -616,7 +616,7 @@ After you create the database, you should reset your MySQL root password:
 
 Then, you can check that the database was created by entering the mysql console:
 
-{{{ 
+```
  mysql -u root -p 
  
  mysql> show databases; 
@@ -629,7 +629,7 @@ Then, you can check that the database was created by entering the mysql console:
  | test     | 
  +----------+ 
  4 rows in set (0.00 sec) 
-}}}
+```
 
 The JUD database is now setup.
 
@@ -637,30 +637,30 @@ The JUD database is now setup.
 
 After the JUD database is created, permissions need to be granted to it. If you are using MySQL for Jabberd 2 authentication or storage, you already have a MySQL user that can be used for the JUD database. If this is the case, enter the MySQL console and run this SQL statement to grant the MySQL user jabberd2 permissions to the JUD database (replace jabberd2 if you are not using the default MySQL user):
 
-{{{
+```
  mysql -u root -p
  mysql> use JUD; 
  mysql> GRANT ALL PRIVILEGES ON *.* TO 'jabberd2'@'localhost' WITH GRANT OPTION; 
-}}}
+```
 
 If you are using MySQL with Jabberd 2 and cannot remember the name for your MySQL user, open sm.xml or c2s.xml and scan down below MySQL driver configuration, where you will find the user and password (pass) that you are using to connect with Jabberd 2.
 
 If you are not using MySQL for authentication or storage, you should run a slightly different SQL statement that will create a new MySQL user and password that users-agent will use to connect to MySQL (replace secret_password with a the password you wish to use for this MySQL user):
 
-{{{
+```
  mysql -u root -p 
  mysql> use JUD;
  mysql> GRANT ALL PRIVILEGES ON *.* TO 'jabberd2'@'localhost' 
  -> IDENTIFIED BY 'secret_password' WITH GRANT OPTION; 
-}}}
+```
 
 Once you have granted permissions, you can test them by using your jabberd2 user to start the MySQL console. You will need your jabberd2 MySQL password (created immediately above or found in sm.xml) to start the console:
 
-{{{
+```
  mysql -u jabberd2 -p
  mysql> use JUD; 
  mysql> select * from jud; 
-}}}
+```
 
 You should receive output something like: Empty set (0.01 sec). Your JUD database is now ready for use by users-agent.
 
@@ -668,14 +668,14 @@ You should receive output something like: Empty set (0.01 sec). Your JUD databas
 
 Users-Agent relies on config.xml for configuration. Open config.xml in a text editor. To get Users-Agent running, I edited the values between these 6 tags:
 
-{{{
+```
  <hostname> 
  <port> 
  <secret> 
  <name> 
  <username> 
  <password> 
-}}}
+```
 
    1. Edit the hostname value to provide the hostname of your Jabberd 2 server. This should match the id at the top of sm.xml.
    2. Edit port to provide the port number that the Jabberd 2 router is listening on. By default, this would be 5347.
@@ -690,10 +690,10 @@ users-agent is now configured for use.
 
 You should now be ready to start and test users-agent. Make sure that your Jabberd 2 and MySQL servers are running. Then, start users-agent :
 
-{{{
+```
  su jabber
  ./users-agent 
-}}}
+```
 
 Users-Agent should start up without returning any errors, and it should not exit. Users-Agent does not put itself into the background, so it should remain running in the terminal.
 
