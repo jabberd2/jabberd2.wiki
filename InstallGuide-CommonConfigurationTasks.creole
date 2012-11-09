@@ -53,8 +53,9 @@ offered the STARTTLS stream extension -->
 ```
 
 The change above will enable STARTTLS on port 5222. Older Jabber clients use port 5223 for SSL enabled communications. If you wish to support SSL on port 5223, uncomment the ssl-port tags:
-
-        {{{<ssl-port>5223</ssl-port>}}}
+```
+<ssl-port>5223</ssl-port>
+```
 
 You may also set per-domain STARTTLS certificates using the <id/> attribute:
 ```
@@ -68,10 +69,12 @@ Your server is now ready for STARTTLS/SSL connections. You need only restart the
 To require STARTTLS communications, add the require-starttls attribute to <id/> tag as below:
 
 ```
+  <local>
+    <!-- [...]
          require-starttls
          If this is enabled, clients must do STARTTLS
          before they can authenticate. Until the stream is encrypted,
-         all packets will be dropped.
+         all packets will be dropped. -->
          <id ... require-starttls='yes' ... />
 ```
 
@@ -131,7 +134,7 @@ To improve security for your Jabberd installation, you should change the passwor
 
 Then, change the password in each of sm.xml, s2s.xml and c2s.xml. In each of these files there are tags for the router user in the router section. Change the password as below (replacing newpass with your new password):
 
- {{{ 
+```
  <!-- Router connection configuration --> 
       <router> 
       <!-- IP/port the router is waiting for connections on --> 
@@ -241,12 +244,14 @@ Use TinyDNS Record Maker to create a set of records to be added to the TinyDNS d
 === 5.7.4. Testing SRV Records === 
 
 Once the your DNS server is properly updated, you should test the listings using Dig. For example, to test the entry of _jabber._tcp.some_domain.com, using the DNS server my.dns_server.com, you would enter the command below:
-
-       {{{    dig @my.dns_server.com _xmpp-server._tcp.some_domain.com any +short }}}
+```
+dig @my.dns_server.com _xmpp-server._tcp.some_domain.com any +short
+```
 
 This should provide you with the data from your DNS SRV record:
-
-       {{{    10 0 5269 host.some_domain.com. }}}
+```
+10 0 5269 host.some_domain.com.
+```
 
 === 5.8. Using Jabberd 1.4 to Connect to Legacy Services === 
 
@@ -441,8 +446,9 @@ A working muc.xml file for MU Conferencing appears below:
 
 '''C''' Checkpoint: Test Your Legacy Component
 Once your legacy component is set up, you should start up the component by running it in a Jabberd 1.4 process using a command similar to this:
-
-          {{{ /usr/local/jabber/jabberd/jabberd -c /etc/jabber/muc.xml }}}
+```
+/usr/local/jabber/jabberd/jabberd -c /etc/jabber/muc.xml
+```
 
 The -c parameter specifies a configuration file for Jabberd 1.4. After you restart your Jabberd 2 server, your new (legacy) service should be running. In the case of MU Conference, you should be able to set up multi-user chat rooms via a compatible client, or via the script included with the tarball.
 
@@ -465,8 +471,9 @@ At the time of writing, JCR 0.2.4 and MU Conference 0.6.0 are the latest version
 === 5.9.1. Download JCR and MU Conference ===
 
 Download the latest JCR package from the JCR Home Page, and the latest MU Conference package from the MU Conference Home Page into a working directory. Then, untar the JCR package:
-
-        {{{ tar -xzvf jcr-0.2.4.tar.gz }}}
+```
+tar -xzvf jcr-0.2.4.tar.gz
+```
 
 JCR has one dependency, glib-2.0. You should check that this is installed on your system before building the JCR library.
 
@@ -513,8 +520,9 @@ The src directory of the JCR package contains an sample configuration file (muc_
 Edit muc_conf.xml for your own installation. Within muc_conf.xml, set the directories for spool, logdir (there are 2 log directories) and pidfile. These should be set to directories over which your jabber user has permissions. (Note that spool refers to the spool directory.) Set the host to a name that is resolvable by your clients. Set the ip to the IP address or hostname of your Jabber server. Set the secret to match the secret used to identify legacy components in your router.xml file (found in the local section). You may also wish to set an administrator JID (sadmin).
 
 Edit your router.xml file to provide an alias for this service. Under the Name aliases section, add an alias that identifies this service:
-
-        {{{ <alias name='conference.somedomain.com' target='linker'/> }}}
+```
+<alias name='conference.somedomain.com' target='linker'/>
+```
 
 Where conference.somedomain.com is the host specified in mu_conf.xml, and linker is the name specified in mu_conf.xml.
 
@@ -570,8 +578,9 @@ Users-Agent relies on these three Perl modules:
 ```
 
 For more information about these modules, see the CPAN site. The easiest way to install these, along with any dependencies, is to use Perl's CPAN.pm install tool. To install the Perl modules, enter the cpan shell by running this command (as super-user):
-
-        {{{ perl -MCPAN -e shell }}}
+```
+perl -MCPAN -e shell
+```
 
 If this is the first time you have used the cpan shell, you will enter an interactive setup script. Once finished, you will be ready to install the packages above (while still in the cpan shell):
 
@@ -601,18 +610,21 @@ Users-Agent is now installed.
 === 5.10.3. Create JUD Database ===
 
 The Users-Agent package contains a createDB script that will create the MySQL JUD database. This script needs to temporary access an existing MySQL database as the means to connect to MySQL and install the JUD database. The easiest way to grant it access is to temporarily disable your MySQL root password by running this command:
-
-        {{{ mysqladmin -u root -p password ""  }}}
+```
+mysqladmin -u root -p password ""
+```
 
 Alternately, you may edit the createDB script so that lines 13 and 17 contain your MySQL root password (enter it between the empty quotes). However, if you do not disable your MySQL root password, you must also export the DBI_DRIVER environment variable prior to running createDB. The DBI_DRIVER variable should be set to a value of dbi:mysql:test:localhost, where test is a working MySQL database.
 
 Once you have disabled your MySQL root password (or edited createDB and set the DBI_DRIVER variable), run the script to create your JUD database:
-
-        {{{ ./createDB }}}
+```
+./createDB
+```
 
 After you create the database, you should reset your MySQL root password:
-
-        {{{ mysqladmin -u root password "oldrootpassword" }}}
+```
+mysqladmin -u root password "oldrootpassword"
+```
 
 Then, you can check that the database was created by entering the mysql console:
 
@@ -731,8 +743,9 @@ This patch is intended for private Jabberd 2 servers, such as may be used by cor
 This patch has not been tested under heavy load. 
 
 In order to apply the patch, first get Users-Agent running as in Section 5.10. Then, download the users-agent.vcard.patch into the directory where your users-agent file is installed. Apply the patch with this command:
-
-      {{{ patch -p0 < users-agent.vcard.patch }}}
+```
+patch -p0 < users-agent.vcard.patch
+```
 
 Edit config.xml so that dbname is the name of your Jabberd 2 MySQL database (usually jabberd2). Edit the username and password if necessary. Restart users-agent, and it should now be connecting to Jabberd 2 vCard data.
 
