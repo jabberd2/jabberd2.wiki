@@ -4,4 +4,4 @@ You can build it simply on presence 'status' table which is maintained by mod_st
 
 You just need to build a web frontend for this table.
 
-
+You may also track presence non-local users. You need to enable 'webstatus' resource in your sm.xml and they need to add 'your.server/webstatus' contact to the roster.
