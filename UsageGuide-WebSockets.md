@@ -5,10 +5,10 @@ Or directly RFC7395 https://tools.ietf.org/html/rfc7395
 
 Configuration c2s.xml
 
-<!-- Enable WebSocket protocol support -->
- <!--
-     <websocket/>
- -->
+> <!-- Enable WebSocket protocol support -->
+>  <!--
+>      <websocket/>
+>  -->
 
 Dependencies
 * http-parser >= 2.0
