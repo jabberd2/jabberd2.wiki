@@ -9,4 +9,4 @@ python setup.py install
 
 twistd punjab
 
-NOTICE: new better way is use WebSockets - https://github.com/jabberd2/jabberd2/wiki/UsageGuide-WebSockets
+**NOTICE: new better way is use WebSockets - https://github.com/jabberd2/jabberd2/wiki/UsageGuide-WebSockets**
