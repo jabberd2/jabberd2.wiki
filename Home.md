@@ -17,6 +17,7 @@ Welcome to the jabberd2 wiki!
 *  [Jabberd for CorporateUs] (wiki/InstallGuide-CorporateConfiguration)
 *  [Using Jabber for Linux System Monitoring] (wiki/InstallGuide-SystemMonitoring)
 *  [Using Jabber for PBX integration] (wiki/UsageGuide-PBXIntegration)
+*  [WebSockets support (NEW)] (wiki/UsageGuide-WebSockets)
 
 # Troubleshooting 
  * [Troubleshooting Tips for Jabberd2] (wiki/InstallGuide-Troubleshooting)
